@@ -357,6 +357,86 @@
     owRender();
   }
 
+  /* ---------- home: current AQI ---------- */
+  var aqw = $('#aqw');
+  if (aqw) {
+    var awCity = $('#aqw-city', aqw), awVal = $('#aqw-val', aqw), awBand = $('#aqw-band', aqw),
+      awAge = $('#aqw-age', aqw), awSel = $('#aqw-switch', aqw), awBtn = $('#aqw-locate', aqw);
+    var AW = null;
+
+    function awBandName(a) {
+      var bs = D.bands || [];
+      for (var i = 0; i < bs.length; i++) { if (a <= bs[i].aqi_max) return bs[i].name; }
+      return '';
+    }
+    function awAgeText(iso) {
+      var t = Date.parse(iso);
+      if (isNaN(t)) return '';
+      var m = Math.round((Date.now() - t) / 60000);
+      if (m < 2) return 'just now';
+      if (m < 60) return m + ' min ago';
+      var h = Math.round(m / 60);
+      if (h < 48) return h + (h === 1 ? ' hour ago' : ' hours ago');
+      return Math.round(h / 24) + ' days ago';
+    }
+    function awName(slug) {
+      var c = (D.cities || []).filter(function (x) { return x.slug === slug; })[0];
+      return c ? c.name : slug;
+    }
+    function awKm(a, b, c, d) {
+      var R = 6371, rad = Math.PI / 180;
+      var dLat = (c - a) * rad, dLon = (d - b) * rad;
+      var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+        Math.cos(a * rad) * Math.cos(c * rad) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+      return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
+    }
+    /* Never invents a number: no reading for the city, or no file at all, and the
+       strip stays hidden. */
+    function awRender(slug) {
+      var r = AW && AW.cities ? AW.cities[slug] : null;
+      if (!r || typeof r.aqi !== 'number' || isNaN(r.aqi)) { aqw.hidden = true; return; }
+      awCity.textContent = awName(slug);
+      awVal.textContent = 'AQI ' + r.aqi;
+      awBand.textContent = awBandName(r.aqi);
+      awAge.textContent = (r.station ? r.station + ', ' : '') + awAgeText(r.observed_at);
+      aqw.hidden = false;
+    }
+    fetch('aqi-current.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || !d.cities) return;
+        AW = d;
+        Object.keys(d.cities).forEach(function (slug) {
+          var o = document.createElement('option');
+          o.value = slug; o.textContent = awName(slug);
+          awSel.appendChild(o);
+        });
+        var first = d.cities.delhi ? 'delhi' : Object.keys(d.cities)[0];
+        if (first) { awSel.value = first; awRender(first); }
+      })
+      .catch(function () { /* stays hidden */ });
+
+    awSel.addEventListener('change', function () { awRender(awSel.value); });
+    if (awBtn && navigator.geolocation) {
+      awBtn.addEventListener('click', function () {
+        awBtn.disabled = true;
+        navigator.geolocation.getCurrentPosition(function (pos) {
+          awBtn.disabled = false;
+          var best = null, bd = Infinity;
+          (D.cities || []).forEach(function (c) {
+            if (c.lat === null || c.lon === null || c.lat === undefined || c.lon === undefined) return;
+            if (!AW || !AW.cities[c.slug]) return;
+            var d = awKm(pos.coords.latitude, pos.coords.longitude, c.lat, c.lon);
+            if (d < bd) { bd = d; best = c; }
+          });
+          if (!best) return;
+          awSel.value = best.slug;
+          awRender(best.slug);
+        }, function () { awBtn.disabled = false; });
+      });
+    }
+  }
+
   /* ---------- AQI check ---------- */
   var ac = $('#ac');
   if (ac) {
