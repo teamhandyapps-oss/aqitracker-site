@@ -298,6 +298,65 @@
     });
   }
 
+  /* ---------- five-year ownership ---------- */
+  var ow = $('#ow');
+  if (ow) {
+    var YEARS = 5;
+    var owModel = $('#ow-model', ow), owState = $('#ow-state', ow), owHours = $('#ow-hours', ow), owHoursOut = $('#ow-hours-out', ow);
+    var costable = (D.purifiers || []).filter(function (m) {
+      return m.watts && m.price_inr && m.filter_price_inr && m.filter_life_hours;
+    });
+    if (!owModel.options.length) {
+      costable.forEach(function (m) {
+        var o = document.createElement('option');
+        o.value = m.id; o.textContent = m.name + ' — ' + inr(m.price_inr);
+        owModel.appendChild(o);
+      });
+    }
+    if (!owState.options.length) {
+      (D.tariffs || []).forEach(function (s) {
+        var o = document.createElement('option');
+        o.value = s.id; o.textContent = s.name;
+        owState.appendChild(o);
+      });
+    }
+
+    function owRender() {
+      var m = costable.find(function (x) { return x.id === owModel.value; }) || costable[0];
+      if (!m) return;
+      var h = parseFloat(owHours.value) || 8;
+      var s = stateById(owState.value);
+      var rate = rateAt(s, D.tariff_default_units || 200) || 0;
+      var h5 = h * 365 * YEARS;
+      var kwh = m.watts * h5 / 1000;
+      var elec = kwh * rate;
+      var changes = Math.max(0, Math.ceil(h5 / m.filter_life_hours) - 1);
+      var filters = m.filter_price_inr * changes;
+      var total = m.price_inr + elec + filters;
+
+      owHoursOut.textContent = h + (h === 1 ? ' hour' : ' hours');
+      $('#ow-total').textContent = inr(total);
+      $('#ow-machine').textContent = inr(m.price_inr);
+      $('#ow-elec').textContent = inr(elec);
+      $('#ow-filters').textContent = inr(filters);
+      $('#ow-year').textContent = inr(total / YEARS);
+      var bar = $('#ow-bar');
+      if (bar && total > 0) {
+        bar.children[0].style.width = (m.price_inr / total * 100) + '%';
+        bar.children[1].style.width = (elec / total * 100) + '%';
+        bar.children[2].style.width = (filters / total * 100) + '%';
+      }
+      $('#ow-formula').textContent = m.name + ' at ' + inr(m.price_inr) + ', ' + m.watts + ' W for ' + h +
+        ' hours a day on ' + (s ? s.name : 'your state') + "'s ₹" + rate.toFixed(2) + ' a unit, and ' + changes +
+        (changes === 0 ? ' (the filter in the box lasts the five years at this runtime)' :
+          ' replacement filter' + (changes === 1 ? '' : 's') + ' at ' + inr(m.filter_price_inr)) + '.';
+    }
+    owModel.addEventListener('change', owRender);
+    owState.addEventListener('change', owRender);
+    owHours.addEventListener('input', owRender);
+    owRender();
+  }
+
   /* ---------- AQI check ---------- */
   var ac = $('#ac');
   if (ac) {

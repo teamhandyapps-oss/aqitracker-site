@@ -251,6 +251,12 @@ footer{border-top:1px solid var(--line);padding:clamp(32px,5vw,56px) 0;margin-to
   background:var(--panel);box-shadow:0 1px 2px rgba(0,0,0,.45),0 22px 46px -22px rgba(0,0,0,.75)}
 [data-theme="dark"] .band .muted,[data-theme="dark"] .band .lede,[data-theme="dark"] .band .micro{color:var(--ink-2)}
 
+/* five-year split bar */
+.split-bar{display:flex;height:10px;border-radius:999px;overflow:hidden;background:var(--line);margin-top:20px}
+.split-bar span{display:block;height:100%}
+.split-key{display:flex;gap:16px;flex-wrap:wrap;font-size:var(--t-micro);color:var(--muted);margin-top:10px}
+.split-key .dot{width:8px;height:8px;border-radius:999px;display:inline-block;margin-right:6px;vertical-align:middle}
+
 /* ground 1: pure white page, white cards, structure by hairline only */
 :root{
   --paper:#FFFFFF;--panel:#FFFFFF;--ink:#101312;--ink-2:#383D3C;--muted:#5F6664;
