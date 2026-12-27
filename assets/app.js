@@ -306,10 +306,6 @@
       for (var i = 0; i < bands.length; i++) { if (a <= bands[i].aqi_max) return bands[i]; }
       return bands[bands.length - 1];
     }
-    function bandForPm(p) {
-      for (var i = 0; i < bands.length; i++) { if (p <= bands[i].pm25_max) return bands[i]; }
-      return bands[bands.length - 1];
-    }
     var citySel = $('#ac-city', ac), aqiIn = $('#ac-aqi', ac);
     (D.cities || []).forEach(function (c) {
       var o = document.createElement('option');
@@ -320,30 +316,30 @@
     any.value = ''; any.textContent = 'Not listed — I will type my own AQI';
     citySel.appendChild(any);
 
-    function verdict(band, pm) {
-      var out = $('#ac-out');
-      var ratio = pm ? (pm / 5) : null;
-      var lines = [];
-      lines.push('<p class="eyebrow">CPCB band</p><div class="figure" style="margin-top:10px">' + band.name + '</div>');
-      lines.push('<p class="lede" style="margin-top:14px">' + band.advice + '</p>');
-      if (ratio) lines.push('<p class="small muted" style="margin-top:12px">That annual average is about ' + num(ratio, 0) + '× the WHO annual guideline for PM2.5 of 5 µg/m³.</p>');
-      out.innerHTML = lines.join('');
-    }
-
+    /* A city figure is a yearly average, so it is read against the yearly WHO
+       guideline. CPCB's bands describe a daily reading and are never applied to it. */
     function fromCity() {
       var c = (D.cities || []).find(function (x) { return x.slug === citySel.value; });
       if (!c) return;
-      var b = bandForPm(c.pm25_2025);
       aqiIn.value = '';
-      verdict(b, c.pm25_2025);
+      var ratio = c.pm25_2025 / 5;
+      var out = $('#ac-out');
+      out.innerHTML = '<p class="eyebrow">Annual average, 2025</p>' +
+        '<div class="figure" style="margin-top:10px">' + c.pm25_2025 + ' <small>µg/m³</small></div>' +
+        '<p class="lede" style="margin-top:14px">About ' + num(ratio, 0) + '× the WHO annual guideline for PM2.5 of 5 µg/m³.</p>' +
+        '<p class="small muted" style="margin-top:12px">That is a yearly average, not a reading for today, and a daily AQI can sit well above or below it. For today, type the AQI your own app shows and read that against the CPCB bands below.</p>';
       $('#ac-caption').textContent = c.name + ', ' + c.state_name + ' — annual average PM2.5 in 2025: ' + c.pm25_2025 + ' µg/m³ (IQAir).';
     }
     function fromAqi() {
       var a = parseFloat(aqiIn.value);
       if (isNaN(a)) return;
       var b = bandForAqi(a);
-      verdict(b, null);
-      $('#ac-caption').textContent = 'Your AQI reading: ' + a + '. This uses the CPCB band, which is built on PM2.5 and PM10 breakpoints.';
+      var out = $('#ac-out');
+      out.innerHTML = '<p class="eyebrow">CPCB band, from a daily AQI</p>' +
+        '<div class="figure" style="margin-top:10px">' + b.name + '</div>' +
+        '<p class="lede" style="margin-top:14px">' + b.advice + '</p>' +
+        '<p class="small muted" style="margin-top:12px">A CPCB band describes a daily reading. It is not a way to classify a yearly average, so the city figures above are not put into these bands.</p>';
+      $('#ac-caption').textContent = 'Your AQI reading: ' + a + '. CPCB bands are built on PM2.5 and PM10 breakpoints for a daily reading.';
     }
     citySel.addEventListener('change', fromCity);
     aqiIn.addEventListener('input', function () { if (aqiIn.value !== '') fromAqi(); });
