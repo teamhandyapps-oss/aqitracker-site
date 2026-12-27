@@ -257,6 +257,11 @@ footer{border-top:1px solid var(--line);padding:clamp(32px,5vw,56px) 0;margin-to
 .split-key{display:flex;gap:16px;flex-wrap:wrap;font-size:var(--t-micro);color:var(--muted);margin-top:10px}
 .split-key .dot{width:8px;height:8px;border-radius:999px;display:inline-block;margin-right:6px;vertical-align:middle}
 
+/* footer badge: the listing mark from the old site, sized to the footer */
+.foot-badge img{display:block;height:40px;width:auto;border-radius:6px}
+[data-theme="dark"] .foot-badge img{box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+@media (max-width:640px){.foot-badge{flex-basis:100%;margin-top:18px}}
+
 /* ground 1: pure white page, white cards, structure by hairline only */
 :root{
   --paper:#FFFFFF;--panel:#FFFFFF;--ink:#101312;--ink-2:#383D3C;--muted:#5F6664;
