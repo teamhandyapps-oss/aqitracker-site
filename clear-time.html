@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How long does an air purifier take to clean a room — AQI Tracker</title>
+<meta name="description" content="Work out the minutes to one air change, 90% and 99% particle removal from room volume and CADR, for every purifier in our sourced table.">
+<link rel="canonical" href="https://aqitracker.com/clear-time.html">
+<meta property="og:title" content="How long does an air purifier take to clean a room — AQI Tracker">
+<meta property="og:description" content="Work out the minutes to one air change, 90% and 99% particle removal from room volume and CADR, for every purifier in our sourced table.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Tool</p>
+<h1 style="margin-top:16px;max-width:15ch">How long until the room is clean.</h1>
+<p class="lede" style="margin-top:22px">A purifier moves a fixed volume of clean air an hour. That is CADR. Divide the room's volume by it and you get the time. No estimates, just the arithmetic.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="grid-2">
+<div class="panel" id="ct">
+  <div class="field"><label for="ct-area">Floor area (m²)</label><input id="ct-area" type="number" min="4" max="200" step="1" value="14"></div>
+  <div class="field"><label for="ct-height">Ceiling height (m)</label><input id="ct-height" type="number" min="2" max="5" step="0.1" value="2.8"></div>
+  <div class="field"><label for="ct-model">Purifier</label><select id="ct-model"></select></div>
+  <div class="field"><label for="ct-cadr">CADR (m³/h)</label><input id="ct-cadr" type="number" min="20" max="1500" step="10" value="360"><p class="hint" id="ct-cadr-hint"></p></div>
+</div>
+<div class="panel">
+  <p class="eyebrow">Time to clean</p>
+  <div class="result" style="margin-top:6px;border-top:0;padding-top:0">
+    <div class="kv"><span>One air change</span><b id="ct-one">—</b></div>
+    <div class="kv"><span>90% of particles removed</span><b id="ct-ninety">—</b></div>
+    <div class="kv"><span>99% of particles removed</span><b id="ct-ninetynine">—</b></div>
+  </div>
+  <p class="micro muted" style="margin-top:16px" id="ct-formula"></p>
+</div>
+</div>
+<p class="note" style="margin-top:28px">The maths assumes the room is well mixed and nothing new is being added while the purifier runs. A real room has dead corners behind the sofa, so add time. CADR is also measured at top speed, which is the loudest setting.</p>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Same room, different machines</p>
+<h2 style="margin-top:12px;max-width:28ch">Minutes to 90% in a 14 m² bedroom</h2>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th>Purifier</th><th class="num">CADR</th><th class="num">Minutes to 90%</th></tr></thead>
+<tbody>
+<tr><td><strong>Philips 4200 Series AC4221</strong></td><td class="num" data-label="CADR">600 m³/h</td><td class="num" data-label="Minutes to 90%">9.0</td></tr>
+<tr><td><strong>Sharp FX-J80M-H</strong></td><td class="num" data-label="CADR">480 m³/h</td><td class="num" data-label="Minutes to 90%">11.3</td></tr>
+<tr><td><strong>Xiaomi Smart Air Purifier 4 Lite</strong></td><td class="num" data-label="CADR">360 m³/h</td><td class="num" data-label="Minutes to 90%">15.0</td></tr>
+<tr><td><strong>Coway AirMega 150 (AP-1019C)</strong></td><td class="num" data-label="CADR">303 m³/h</td><td class="num" data-label="Minutes to 90%">17.9</td></tr>
+<tr><td><strong>Philips 1000 Series AC1711</strong></td><td class="num" data-label="CADR">300 m³/h</td><td class="num" data-label="Minutes to 90%">18.0</td></tr>
+<tr><td><strong>Coway AirMega 250 (AP-1720H)</strong></td><td class="num" data-label="CADR">261 m³/h</td><td class="num" data-label="Minutes to 90%">20.7</td></tr>
+<tr><td><strong>Coway AirMega 100 (AP-0823E)</strong></td><td class="num" data-label="CADR">240 m³/h</td><td class="num" data-label="Minutes to 90%">22.5</td></tr>
+<tr><td><strong>Xiaomi Smart Air Purifier 4 Compact</strong></td><td class="num" data-label="CADR">230 m³/h</td><td class="num" data-label="Minutes to 90%">23.5</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">14 m² floor area, 2.8 m ceiling, so 39.2 m³ of air. Two purifiers in our table publish no CADR, so they are not here.</p>
+</div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a></div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

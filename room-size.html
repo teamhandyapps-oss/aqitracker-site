@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room size to CADR calculator for air purifiers — AQI Tracker</title>
+<meta name="description" content="Work out the CADR a room needs from its floor area, ceiling height and air changes an hour, then see which purifiers sold in India meet it.">
+<link rel="canonical" href="https://aqitracker.com/room-size.html">
+<meta property="og:title" content="Room size to CADR calculator for air purifiers — AQI Tracker">
+<meta property="og:description" content="Work out the CADR a room needs from its floor area, ceiling height and air changes an hour, then see which purifiers sold in India meet it.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html" aria-current="page">Room size</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">03 — Room size</p>
+<h1 style="margin-top:16px;max-width:14ch">Size it to the room.</h1>
+<p class="lede" style="margin-top:22px">A room needs a certain volume of clean air an hour. That number is CADR in cubic metres per hour. Manufacturers publish CADR, so this is arithmetic rather than advice.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="grid-2">
+<div class="panel" id="rs">
+  <div class="field"><label for="rs-area">Floor area (m²)</label><input id="rs-area" type="number" min="4" max="200" step="1" value="14">
+  <div class="chips" style="margin-top:10px"><button type="button" class="chip" data-area="10">Bedroom, 10 m²</button><button type="button" class="chip" data-area="14">Bedroom, 14 m²</button><button type="button" class="chip" data-area="22">Living room, 22 m²</button><button type="button" class="chip" data-area="32">Hall, 32 m²</button></div></div>
+  <div class="field"><label for="rs-height">Ceiling height (m)</label><input id="rs-height" type="number" min="2" max="5" step="0.1" value="2.8"></div>
+  <div class="field"><label for="rs-ach">Air changes an hour</label><select id="rs-ach">
+    <option value="4">4 — light use, clean air outside</option>
+    <option value="5" selected>5 — the usual bedroom target</option>
+    <option value="6">6 — smoky or dusty air, allergies</option>
+  </select><p class="hint">CADR needed = floor area × ceiling height × air changes.</p></div>
+</div>
+<div class="panel">
+  <p class="eyebrow">You need</p>
+  <p class="figure" id="rs-need" style="margin-top:10px">—</p>
+  <p class="small muted" id="rs-count" style="margin-top:16px"></p>
+  <div class="result" id="rs-list"></div>
+</div>
+</div>
+<div style="margin-top:40px" id="conv">
+<p class="eyebrow">Converters</p>
+<h2 style="margin-top:12px">The units people mix up</h2>
+<div class="grid-3" style="margin-top:20px">
+<div class="panel"><label for="conv-sqft">Square feet</label><input id="conv-sqft" type="number" min="0" step="10" value="150"><p class="hint" id="conv-sqft-out">= 13.9 m²</p></div>
+<div class="panel"><label for="conv-m2">Square metres</label><input id="conv-m2" type="number" min="0" step="1" value="14"><p class="hint" id="conv-m2-out">= 150.7 sq ft</p></div>
+<div class="panel"><label for="conv-cfm">CFM (US ratings)</label><input id="conv-cfm" type="number" min="0" step="10" value="200"><p class="hint" id="conv-cfm-out">= 340 m³/h</p></div>
+</div>
+<p class="micro muted" style="margin-top:12px">1 m² = 10.764 sq ft. 1 CFM = 1.699 m³/h. A US listing quoting CFM is quoting the same CADR in different units, so convert before comparing.</p>
+</div>
+
+<div style="margin-top:40px">
+<p class="eyebrow">Air changes</p>
+<h2 style="margin-top:12px;max-width:30ch">Why 5 changes an hour is the usual bedroom number</h2>
+<div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
+<thead><tr><th>Air changes an hour</th><th>What it suits</th></tr></thead>
+<tbody>
+<tr><td data-label="ACH"><strong>4</strong></td><td class="small">Clean outdoor air, a room used in the day, no allergy in the house.</td></tr>
+<tr><td data-label="ACH"><strong>5</strong></td><td class="small">A bedroom overnight. The default here, and the one most sizing guides use.</td></tr>
+<tr><td data-label="ACH"><strong>6</strong></td><td class="small">Smoky or dusty air, allergies, a kitchen while cooking. See <a href="kitchen-smoke.html" style="text-decoration:underline">the kitchen page</a>.</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">These are conventions, not regulations. Nothing in Indian building code sets a number for a domestic air purifier, so we use the range that equipment sizing guides use and say so.</p>
+</div>
+<p class="note" style="margin-top:28px">CADR is measured at the purifier's top speed, which is the loudest setting. A unit that only just meets the number will spend its life at full blast. Some headroom is worth paying for in a bedroom. To turn a CADR into minutes, use the <a href="clear-time.html" style="text-decoration:underline">clear-time calculator</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a></div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

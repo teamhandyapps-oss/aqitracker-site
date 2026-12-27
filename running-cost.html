@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air purifier running cost calculator, India — AQI Tracker</title>
+<meta name="description" content="Wattage × hours × your electricity unit rate, with every state’s FY 2026-27 domestic tariff slab as the default. See the monthly and yearly cost of running a purifier.">
+<link rel="canonical" href="https://aqitracker.com/running-cost.html">
+<meta property="og:title" content="Air purifier running cost calculator, India — AQI Tracker">
+<meta property="og:description" content="Wattage × hours × your electricity unit rate, with every state’s FY 2026-27 domestic tariff slab as the default. See the monthly and yearly cost of running a purifier.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html" aria-current="page">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main>
+<section class="hero band band-hero"><div class="band-bg" aria-hidden="true"></div><div class="wrap">
+<p class="eyebrow">01 — Running cost</p>
+<h1 style="margin-top:16px;max-width:14ch">What it costs to run.</h1>
+<p class="lede" style="margin-top:22px">Pick a purifier or type its wattage, set the hours, then use your state's tariff as a starting point and your own bill's rate if you know it.</p>
+<div class="grid-2" style="margin-top:clamp(28px,4vw,48px)">
+<div class="panel card-ground" id="rc">
+  <div class="field"><label for="rc-model">Purifier</label><select id="rc-model"></select></div>
+  <div class="field"><label for="rc-watts">Watts</label><input id="rc-watts" type="number" min="1" max="2000" step="1" value="33"><p class="hint">Manufacturer-stated maximum. Auto mode usually draws less.</p></div>
+  <div class="field"><label for="rc-hours">Hours a day</label><input id="rc-hours" type="range" min="1" max="24" step="1" value="8"><p class="hint"><span id="rc-hours-out">8 hours</span></p></div>
+  <div class="field"><label for="rc-state">State</label><select id="rc-state"></select></div>
+  <div class="field"><label for="rc-rate">Your unit rate (₹ per kWh)</label><input id="rc-rate" type="number" min="0" step="0.05" value="4.5"><p class="hint" id="rc-rate-hint"></p></div>
+</div>
+<div class="panel card-ground">
+  <p class="eyebrow">A month</p>
+  <p class="figure" id="rc-month" style="margin-top:10px">—</p>
+  <div class="result">
+    <div class="kv"><span>Electricity used</span><b id="rc-kwh">—</b></div>
+    <div class="kv"><span>A year</span><b id="rc-year">—</b></div>
+    <div class="kv"><span>Four winter months</span><b id="rc-season">—</b></div>
+  </div>
+  <p class="micro muted" style="margin-top:16px" id="rc-formula"></p>
+  <div style="margin-top:26px"><p class="eyebrow" style="margin-bottom:12px">A year, by model</p><div id="rc-chart"></div></div>
+</div>
+</div>
+</div></section>
+<section class="home-tight" style="padding-top:0"><div class="wrap">
+<div>
+<p class="eyebrow">By the hour</p>
+<h2 style="margin-top:12px;max-width:30ch">kWh a year, at three runtimes</h2>
+<p class="small muted" style="margin-top:12px">Rate-free again, so you can multiply by your own unit rate. 8 hours is a bedroom overnight, 16 is a bedroom plus evening, 24 is a bad week in Delhi.</p>
+<div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
+<thead><tr><th>Purifier</th><th class="num">8 h a day</th><th class="num">16 h a day</th><th class="num">24 h a day</th></tr></thead>
+<tbody>
+<tr><td><strong>Philips 1000 Series AC1711</strong><div class="micro muted">27 W</div></td><td class="num" data-label="8 h a day">79 kWh</td><td class="num" data-label="16 h a day">158 kWh</td><td class="num" data-label="24 h a day">237 kWh</td></tr>
+<tr><td><strong>Xiaomi Smart Air Purifier 4 Lite</strong><div class="micro muted">33 W</div></td><td class="num" data-label="8 h a day">96 kWh</td><td class="num" data-label="16 h a day">193 kWh</td><td class="num" data-label="24 h a day">289 kWh</td></tr>
+<tr><td><strong>Coway AirMega 150 (AP-1019C)</strong><div class="micro muted">38 W</div></td><td class="num" data-label="8 h a day">111 kWh</td><td class="num" data-label="16 h a day">222 kWh</td><td class="num" data-label="24 h a day">333 kWh</td></tr>
+<tr><td><strong>Sharp FX-J80M-H</strong><div class="micro muted">48 W</div></td><td class="num" data-label="8 h a day">140 kWh</td><td class="num" data-label="16 h a day">280 kWh</td><td class="num" data-label="24 h a day">420 kWh</td></tr>
+<tr><td><strong>Philips 4200 Series AC4221</strong><div class="micro muted">54 W</div></td><td class="num" data-label="8 h a day">158 kWh</td><td class="num" data-label="16 h a day">315 kWh</td><td class="num" data-label="24 h a day">473 kWh</td></tr>
+<tr><td><strong>Coway AirMega 250 (AP-1720H)</strong><div class="micro muted">64 W</div></td><td class="num" data-label="8 h a day">187 kWh</td><td class="num" data-label="16 h a day">374 kWh</td><td class="num" data-label="24 h a day">561 kWh</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">At ₹8 a unit, even the thirstiest model on this list costs about ₹5,400 a year at 24 hours a day. A replacement filter usually costs more.</p>
+</div>
+
+<div style="margin-top:44px">
+<p class="eyebrow">The defaults</p>
+<h2 style="margin-top:12px;max-width:30ch">What each state charges at 300 units a month</h2>
+<p class="small muted" style="margin-top:12px">The base energy charge only, before fixed charges, duty and fuel surcharges. These are the numbers the calculator starts from.</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th>State</th><th class="num">Rate at 300 units</th><th class="hide-sm">Schedule</th></tr></thead>
+<tbody>
+<tr><td><strong>Delhi</strong><div class="micro muted">BRPL, BYPL, TPDDL</div></td><td class="num" data-label="Rate at 300 units">₹4.50</td><td class="small hide-sm">FPPAS order 10 Jul 2026; base schedule 1 Oct 2021</td></tr>
+<tr><td><strong>Uttar Pradesh</strong><div class="micro muted">NPCL, MVVNL, PVVNL, DVVNL, PuVVNL</div></td><td class="num" data-label="Rate at 300 units">₹6.00</td><td class="small hide-sm">UPERC NPCL order dated 2 Jul 2026</td></tr>
+<tr><td><strong>Haryana</strong><div class="micro muted">DHBVN, UHBVN</div></td><td class="num" data-label="Rate at 300 units">₹2.70</td><td class="small hide-sm">HERC order 25 Mar 2026<div class="micro muted">Higher slabs not verified</div></td></tr>
+<tr><td><strong>Punjab</strong><div class="micro muted">PSPCL</div></td><td class="num" data-label="Rate at 300 units">₹3.85</td><td class="small hide-sm">PSERC order FY 2026-27</td></tr>
+<tr><td><strong>Rajasthan</strong><div class="micro muted">JVVNL, AVVNL, JDVVNL</div></td><td class="num" data-label="Rate at 300 units">₹7.00</td><td class="small hide-sm">RERC order 30 Mar 2026</td></tr>
+<tr><td><strong>Gujarat</strong><div class="micro muted">DGVCL, MGVCL, PGVCL, UGVCL</div></td><td class="num" data-label="Rate at 300 units">₹5.20</td><td class="small hide-sm">GERC order 25 Mar 2026</td></tr>
+<tr><td><strong>Madhya Pradesh</strong><div class="micro muted">MPMKVVCL, MPPKVVCL, MPPaKVVCL</div></td><td class="num" data-label="Rate at 300 units">₹7.05</td><td class="small hide-sm">MPERC order 26 Mar 2026</td></tr>
+<tr><td><strong>Maharashtra</strong><div class="micro muted">MSEDCL, AEML, BEST, TPC</div></td><td class="num" data-label="Rate at 300 units">₹5.85</td><td class="small hide-sm">MERC FY 2026-27 schedule</td></tr>
+<tr><td><strong>Karnataka</strong><div class="micro muted">BESCOM, MESCOM, HESCOM, CESC, GESCOM</div></td><td class="num" data-label="Rate at 300 units">₹5.80</td><td class="small hide-sm">KERC FY 2026-27 schedule</td></tr>
+<tr><td><strong>Tamil Nadu</strong><div class="micro muted">TANGEDCO</div></td><td class="num" data-label="Rate at 300 units">₹4.95</td><td class="small hide-sm">TNERC order of 1 Jul 2025, over a year old</td></tr>
+<tr><td><strong>West Bengal</strong><div class="micro muted">CESC, WBSEDCL</div></td><td class="num" data-label="Rate at 300 units">₹7.62</td><td class="small hide-sm">WBERC order in force since 1 Apr 2025</td></tr>
+<tr><td><strong>Meghalaya</strong><div class="micro muted">MePDCL</div></td><td class="num" data-label="Rate at 300 units">₹5.10</td><td class="small hide-sm">MSERC order 26 Mar 2026</td></tr>
+<tr><td><strong>Telangana</strong><div class="micro muted">TSSPDCL, TGSPDCL</div></td><td class="num" data-label="Rate at 300 units">₹3.10</td><td class="small hide-sm">TGERC RST order FY 2026-27<div class="micro muted">Higher slabs not verified</div></td></tr>
+</tbody></table></div>
+</div>
+<p class="note" style="margin-top:28px">This is the energy charge only. Your bill also carries a fixed charge, electricity duty and a fuel surcharge, none of which a purifier changes. Filter costs are on <a href="filter-cost.html" style="text-decoration:underline">the filter page</a>.</p>
+</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a></div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

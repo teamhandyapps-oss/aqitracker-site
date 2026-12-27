@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air purifier filter replacement cost, by model and city — AQI Tracker</title>
+<meta name="description" content="HEPA filter prices and rated lives for purifiers sold in India, the yearly cost at your runtime, and how dust season in north India compares with the coast.">
+<link rel="canonical" href="https://aqitracker.com/filter-cost.html">
+<meta property="og:title" content="Air purifier filter replacement cost, by model and city — AQI Tracker">
+<meta property="og:description" content="HEPA filter prices and rated lives for purifiers sold in India, the yearly cost at your runtime, and how dust season in north India compares with the coast.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html" aria-current="page">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">02 — Filters</p>
+<h1 style="margin-top:16px;max-width:16ch">The filter is the real cost.</h1>
+<p class="lede" style="margin-top:22px">A replacement filter costs between an eighth and a third of the purifier itself, and you will buy more than one. Here is the published price, the published life, and what a year works out to at the hours you actually run it. If you are deciding whether to buy at all, read <a href="worth-it.html" style="text-decoration:underline">is a purifier worth it</a> first.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap" id="fc">
+<div class="panel" style="margin-bottom:28px">
+  <label for="fc-hours">Hours a day</label>
+  <input id="fc-hours" type="range" min="1" max="24" step="1" value="8">
+  <p class="hint"><span id="fc-hours-out">8 hours a day</span></p>
+</div>
+<div class="table-wrap table-plain"><table class="cards-sm">
+<thead><tr><th>Purifier</th><th class="num">Filter price</th><th class="num">Stated life</th><th class="num">Per 1,000 hours</th><th class="num">A year at these hours</th></tr></thead>
+<tbody id="fc-body"></tbody>
+</table></div>
+<div style="margin-top:24px" id="fc-priceonly"></div>
+<p class="small muted" style="margin-top:14px">Cost per 1,000 hours is the filter price divided by its rated hours. It is the one figure that compares a cheap filter with a short life against an expensive one with a long life.</p>
+<p class="note" style="margin-top:24px">A year is the filter price × (hours a day × 365 ÷ the maker's rated hours). Rated hours assume the maker's own test conditions. In heavy dust, filters load faster than the box says, so treat these figures as the floor of what you will spend.</p>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow">Dust season, and the coast</p>
+<h2 style="margin-top:12px;max-width:32ch">Where you live decides how hard the filter works.</h2>
+<p class="lede" style="margin-top:16px">We do not apply a made-up multiplier to anyone's city. Instead: the 2025 measured PM2.5 for each city, and the daily runtime that level of air justifies. More hours means the filter loads sooner.</p>
+<div class="table-wrap table-plain" style="margin-top:28px"><table class="cards-sm">
+<thead><tr><th>City</th><th class="num">PM2.5, 2025</th><th>CPCB band</th><th class="num">Sensible runtime</th></tr></thead>
+<tbody>
+<tr><td><a href="cities/loni.html"><strong>Loni</strong></a><div class="micro muted">Uttar Pradesh · Indo-Gangetic plain</div></td><td class="num" data-label="PM2.5, 2025">112.5</td><td data-label="CPCB band">Poor</td><td class="num" data-label="Sensible runtime">16–24 h</td></tr>
+<tr><td><a href="cities/byrnihat.html"><strong>Byrnihat</strong></a><div class="micro muted">Meghalaya · Northeast valley</div></td><td class="num" data-label="PM2.5, 2025">101.1</td><td data-label="CPCB band">Poor</td><td class="num" data-label="Sensible runtime">16–24 h</td></tr>
+<tr><td><a href="cities/delhi.html"><strong>Delhi</strong></a><div class="micro muted">Delhi · Indo-Gangetic plain</div></td><td class="num" data-label="PM2.5, 2025">99.6</td><td data-label="CPCB band">Poor</td><td class="num" data-label="Sensible runtime">16–24 h</td></tr>
+<tr><td><a href="cities/ghaziabad.html"><strong>Ghaziabad</strong></a><div class="micro muted">Uttar Pradesh · Indo-Gangetic plain</div></td><td class="num" data-label="PM2.5, 2025">89.2</td><td data-label="CPCB band">Moderately polluted</td><td class="num" data-label="Sensible runtime">8–16 h</td></tr>
+<tr><td><a href="cities/ula.html"><strong>Ula</strong></a><div class="micro muted">West Bengal · Coastal, humid</div></td><td class="num" data-label="PM2.5, 2025">86.8</td><td data-label="CPCB band">Moderately polluted</td><td class="num" data-label="Sensible runtime">8–16 h</td></tr>
+<tr><td><a href="cities/mullanpur-dhaka.html"><strong>Mullanpur Dhaka</strong></a><div class="micro muted">Punjab · Indo-Gangetic plain</div></td><td class="num" data-label="PM2.5, 2025">86.2</td><td data-label="CPCB band">Moderately polluted</td><td class="num" data-label="Sensible runtime">8–16 h</td></tr>
+<tr><td><a href="cities/madhyamgram.html"><strong>Madhyamgram</strong></a><div class="micro muted">West Bengal · Coastal, humid</div></td><td class="num" data-label="PM2.5, 2025">83.3</td><td data-label="CPCB band">Moderately polluted</td><td class="num" data-label="Sensible runtime">8–16 h</td></tr>
+<tr><td><a href="cities/noida.html"><strong>Noida</strong></a><div class="micro muted">Uttar Pradesh · Indo-Gangetic plain</div></td><td class="num" data-label="PM2.5, 2025">80.5</td><td data-label="CPCB band">Moderately polluted</td><td class="num" data-label="Sensible runtime">8–16 h</td></tr>
+<tr><td><a href="cities/greater-noida.html"><strong>Greater Noida</strong></a><div class="micro muted">Uttar Pradesh · Indo-Gangetic plain</div></td><td class="num" data-label="PM2.5, 2025">77.2</td><td data-label="CPCB band">Moderately polluted</td><td class="num" data-label="Sensible runtime">8–16 h</td></tr>
+<tr><td><a href="cities/gurugram.html"><strong>Gurugram</strong></a><div class="micro muted">Haryana · Indo-Gangetic plain</div></td><td class="num" data-label="PM2.5, 2025">74.6</td><td data-label="CPCB band">Moderately polluted</td><td class="num" data-label="Sensible runtime">8–16 h</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Runtime is our rule of thumb from the CPCB band, not a manufacturer figure. The Indo-Gangetic cities carry the dust season from late October to February; the coastal ones get it in the air all year rather than in one block.</p>
+</div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a></div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

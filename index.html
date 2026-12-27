@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air purifier running cost, filter cost and room sizing — AQI Tracker</title>
+<meta name="description" content="Work out what an air purifier costs to run and to filter in India, size one for your room, and check whether your city’s air needs one. Every figure sourced.">
+<link rel="canonical" href="https://aqitracker.com/">
+<meta property="og:title" content="Air purifier running cost, filter cost and room sizing — AQI Tracker">
+<meta property="og:description" content="Work out what an air purifier costs to run and to filter in India, size one for your room, and check whether your city’s air needs one. Every figure sourced.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main>
+<section class="hero hero-home band"><div class="band-bg" aria-hidden="true"></div><div class="wrap"><div class="hero-grid">
+<div>
+<p class="eyebrow">Air purifier maths</p>
+<h1 style="margin-top:16px">What a purifier costs to run.</h1>
+<p class="lede" style="margin-top:18px">Set the model, the hours and your state, and the running cost is on screen.</p>
+<p class="micro muted" style="margin-top:18px">Prices from the maker's own page, rates from the state's tariff order, both dated.</p>
+</div>
+<div class="calc card-ground" id="hc">
+<div class="field"><label for="hc-model">Purifier</label>
+<select id="hc-model">
+<option value="philips-ac1711">Philips 1000 Series AC1711 — 27 W</option>
+<option value="xiaomi-4-lite" selected>Xiaomi Smart Air Purifier 4 Lite — 33 W</option>
+<option value="coway-airmega-150">Coway AirMega 150 (AP-1019C) — 38 W</option>
+<option value="sharp-fx-j80m-h">Sharp FX-J80M-H — 48 W</option>
+<option value="philips-ac4221">Philips 4200 Series AC4221 — 54 W</option>
+<option value="coway-airmega-250">Coway AirMega 250 (AP-1720H) — 64 W</option>
+<option value="custom">Another purifier (enter watts)</option>
+</select></div>
+<div class="field-row">
+<div class="field"><label for="hc-watts">Watts</label><input id="hc-watts" type="number" min="1" max="2000" step="1" value="33" disabled></div>
+<div class="field"><label for="hc-hours">Hours a day</label><input id="hc-hours" type="range" min="1" max="24" step="1" value="8"><p class="hint"><span id="hc-hours-out">8 hours</span></p></div>
+</div>
+<div class="field"><label for="hc-state">State</label>
+<select id="hc-state">
+<option value="delhi" selected>Delhi</option>
+<option value="uttar-pradesh">Uttar Pradesh</option>
+<option value="haryana">Haryana</option>
+<option value="punjab">Punjab</option>
+<option value="rajasthan">Rajasthan</option>
+<option value="gujarat">Gujarat</option>
+<option value="madhya-pradesh">Madhya Pradesh</option>
+<option value="maharashtra">Maharashtra</option>
+<option value="karnataka">Karnataka</option>
+<option value="tamil-nadu">Tamil Nadu</option>
+<option value="west-bengal">West Bengal</option>
+<option value="meghalaya">Meghalaya</option>
+<option value="telangana">Telangana</option>
+</select></div>
+<div class="calc-answer">
+<div><p class="eyebrow">A month</p><p class="figure" id="hc-month">₹36</p></div>
+<div><p class="eyebrow">A year</p><p class="figure" id="hc-year">₹428</p></div>
+</div>
+<p class="micro muted" id="hc-rate-note" style="margin-top:14px">Delhi: ₹4.50 a unit, the base energy charge at 300 units (FPPAS order 10 Jul 2026; base schedule 1 Oct 2021). Your own bill will differ.</p>
+<p class="small" style="margin-top:14px"><a href="running-cost.html" style="text-decoration:underline">Full calculator: override the rate and compare every model</a></p>
+</div>
+</div></div></section>
+
+<section class="proof home-tight"><div class="wrap"><div class="grid-3">
+<div><p class="eyebrow">Where the figures come from</p><p class="small" style="margin-top:10px">Every price, wattage, CADR and filter life is read from the manufacturer's or the retailer's own page, and each one links to it. Read on 27 December 2026.</p></div>
+<div><p class="eyebrow">Electricity</p><p class="small" style="margin-top:10px">Rates come from each state commission's tariff order, with the order and its date recorded. 13 states, FY 2026-27.</p></div>
+<div><p class="eyebrow">No estimates</p><p class="small" style="margin-top:10px">Where a maker does not publish a figure, the table shows a dash rather than a number we made up. This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</p></div>
+</div></div></section>
+
+<section class="home-tight" style="padding-top:0"><div class="wrap">
+<p class="eyebrow">The other three</p>
+<div class="grid-3" style="margin-top:18px">
+<div class="panel"><h2><a href="filter-cost.html">What a year of filters costs</a></h2><p class="small muted" style="margin-top:8px">Replacement filter price and the maker's stated life, per model and per city.</p></div>
+<div class="panel"><h2><a href="room-size.html">Which purifier fits your room</a></h2><p class="small muted" style="margin-top:8px">Room size to the clean-air delivery rate a purifier needs to keep up.</p></div>
+<div class="panel"><h2><a href="aqi-check.html">Whether your air needs one</a></h2><p class="small muted" style="margin-top:8px">Your city's measured PM2.5, read against the CPCB bands, and a straight answer.</p></div>
+</div>
+</div></section>
+
+<section class="home-tight"><div class="wrap">
+<p class="eyebrow">Guides</p>
+<div class="link-row" style="margin-top:14px">
+<a href="clear-time.html">Clear time</a>
+<a href="noise.html">Noise, in decibels</a>
+<a href="kitchen-smoke.html">Kitchen smoke</a>
+<a href="purifier-vs-ac.html">Purifier vs AC</a>
+<a href="worth-it.html">Is it worth it</a>
+<a href="most-polluted-cities.html">The ten most polluted cities</a>
+</div>
+<p class="small muted" style="margin-top:14px">Do I need one, by city: <a href="need/bengaluru.html" style="text-decoration:underline">Bengaluru</a> · <a href="need/mumbai.html" style="text-decoration:underline">Mumbai</a> · <a href="need/chennai.html" style="text-decoration:underline">Chennai</a> · <a href="need/hyderabad.html" style="text-decoration:underline">Hyderabad</a></p>
+</div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a></div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does your AQI need an air purifier? CPCB bands explained — AQI Tracker</title>
+<meta name="description" content="Read your city’s measured PM2.5 or your own AQI reading against the CPCB bands and see whether a purifier is worth it.">
+<link rel="canonical" href="https://aqitracker.com/aqi-check.html">
+<meta property="og:title" content="Does your AQI need an air purifier? CPCB bands explained — AQI Tracker">
+<meta property="og:description" content="Read your city’s measured PM2.5 or your own AQI reading against the CPCB bands and see whether a purifier is worth it.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="aqi-check.html" aria-current="page">AQI check</a>
+<a href="data.html">Data</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">04 — Your air</p>
+<h1 style="margin-top:16px;max-width:16ch">Does your air need one?</h1>
+<p class="lede" style="margin-top:22px">Measured air, not marketing. Pick one of the ten cities we track, or type the AQI your own app is showing, and read it against the CPCB bands.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="grid-2">
+<div class="panel" id="ac">
+  <div class="field"><label for="ac-city">City</label><select id="ac-city"></select></div>
+  <div class="field"><label for="ac-aqi">Or your own AQI reading</label><input id="ac-aqi" type="number" min="0" max="500" step="1" placeholder="e.g. 214"><p class="hint">From any CPCB-linked app or the same number on a purifier's display.</p></div>
+</div>
+<div class="panel">
+  <div id="ac-out"></div>
+  <p class="small muted" style="margin-top:18px" id="ac-caption"></p>
+  <p class="micro muted" style="margin-top:14px">City figures are 2025 annual averages, not today's reading. A single bad evening can sit two bands above the yearly average.</p>
+</div>
+</div>
+
+<div class="table-wrap" style="margin-top:36px"><table class="cards-sm">
+<thead><tr><th>CPCB band</th><th class="num">AQI</th><th class="num">PM2.5 <span class="unit">µg/m³</span></th><th>What it means for a purifier</th></tr></thead>
+<tbody>
+<tr><td><strong>Good</strong></td><td class="num" data-label="AQI">0–50</td><td class="num" data-label="PM2.5 µg/m³">0–30</td><td class="small">A purifier is optional here. If you have asthma, allergies or a smoker in the house, it still helps on the bad days.</td></tr>
+<tr><td><strong>Satisfactory</strong></td><td class="num" data-label="AQI">51–100</td><td class="num" data-label="PM2.5 µg/m³">31–60</td><td class="small">A purifier earns its place in a bedroom or a room with a closed door, mainly for allergy and asthma relief.</td></tr>
+<tr><td><strong>Moderately polluted</strong></td><td class="num" data-label="AQI">101–200</td><td class="num" data-label="PM2.5 µg/m³">61–90</td><td class="small">Worth having. Run it in the room you sleep in, and keep windows shut on the worst days.</td></tr>
+<tr><td><strong>Poor</strong></td><td class="num" data-label="AQI">201–300</td><td class="num" data-label="PM2.5 µg/m³">91–120</td><td class="small">Yes. A purifier sized for the room is a reasonable buy, and running it overnight matters more than the brand.</td></tr>
+<tr><td><strong>Very poor</strong></td><td class="num" data-label="AQI">301–400</td><td class="num" data-label="PM2.5 µg/m³">121–250</td><td class="small">Yes, and size it properly. At this level a small unit in a large room will not keep up, and running it at full speed is loud and costs more.</td></tr>
+<tr><td><strong>Severe</strong></td><td class="num" data-label="AQI">401–500</td><td class="num" data-label="PM2.5 µg/m³">250+</td><td class="small">Yes. Purifier plus closing the house. Expect filter changes sooner than the box says.</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Bands and PM2.5 breakpoints from the CPCB's National Air Quality Index. The WHO annual guideline of 5 µg/m³ for PM2.5 is from the <a href="https://www.who.int/news-room/questions-and-answers/item/who-global-air-quality-guidelines" style="text-decoration:underline">WHO global air quality guidelines</a>. The last band has no upper bound.</p>
+</div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a></div>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

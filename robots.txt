@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aqitracker.com/sitemap.xml
