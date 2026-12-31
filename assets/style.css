@@ -338,3 +338,10 @@ h3{font-weight:600;letter-spacing:0}
 
 /* caret clearance on underline selects */
 select{padding-right:34px}
+
+/* comprehensive-fix additions */
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{left:12px;top:12px;width:auto;height:auto;padding:8px 14px;background:var(--ink);color:var(--paper);z-index:50}
+.breadcrumb{font-size:var(--t-micro);color:var(--muted);margin-bottom:20px}
+.breadcrumb a{text-decoration:underline}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}

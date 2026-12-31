@@ -60,11 +60,11 @@
       hHoursOut.textContent = h + (h === 1 ? ' hour' : ' hours');
       var month = w * h * 30 / 1000 * rate;
       hMonth.textContent = inr(month);
-      hYear.textContent = inr(month * 12);
+      hYear.textContent = inr(w * h * 365 / 1000 * rate);
       if (s && hNote) {
         hNote.textContent = s.name + ': \u20b9' + rate.toFixed(2) + ' a unit, the base energy charge at ' +
           (D.tariff_default_units || 300) + ' units (' + s.effective_label + ').' +
-          (s.partial ? ' Only the first Haryana slabs could be verified, so this is the highest rate we could source.' : '') +
+          (s.partial ? ' Only slabs up to 100 units a month could be verified for ' + s.name + ', so this rate will understate a 300-unit bill \u2014 use the full calculator to enter your own rate.' : '') +
           ' Your own bill will differ.';
       }
     }
@@ -85,6 +85,7 @@
         hoursOut = $('#rc-hours-out', rc), stateSel = $('#rc-state', rc), rateIn = $('#rc-rate', rc),
         rateHint = $('#rc-rate-hint', rc);
 
+    if (!modelSel.options.length) {
     modelsWith('watts').forEach(function (m) {
       var o = document.createElement('option');
       o.value = m.id; o.textContent = m.name + ' — ' + m.watts + ' W';
@@ -93,12 +94,15 @@
     var custom = document.createElement('option');
     custom.value = 'custom'; custom.textContent = 'Another purifier (enter watts)';
     modelSel.appendChild(custom);
+    }
 
+    if (!stateSel.options.length) {
     (D.tariffs || []).forEach(function (s) {
       var o = document.createElement('option');
       o.value = s.id; o.textContent = s.name;
       stateSel.appendChild(o);
     });
+    }
 
     function setRateFromState() {
       var s = stateById(stateSel.value);
@@ -107,7 +111,7 @@
       rateHint.textContent = s
         ? 'Base energy charge of ₹' + r.toFixed(2) + '/kWh at ' + (D.tariff_default_units || 200) + ' units a month, ' + s.name + ' (' + s.effective_label + '). Override it with the rate on your own bill.'
         : '';
-      if (s && s.partial) rateHint.textContent += ' Only the first Haryana slabs could be verified, so this rate is the highest one we could source.';
+      if (s && s.partial) rateHint.textContent += ' Only slabs up to 100 units a month could be verified for ' + s.name + ', so this rate will understate a 300-unit bill \u2014 override it with your own.';
     }
 
     function currentWatts() {
@@ -120,7 +124,7 @@
       var w = currentWatts(), h = parseFloat(hours.value), rate = parseFloat(rateIn.value) || 0;
       hoursOut.textContent = h + (h === 1 ? ' hour' : ' hours');
       var kwhMonth = w * h * 30 / 1000;
-      var month = kwhMonth * rate, year = month * 12;
+      var month = kwhMonth * rate, year = w * h * 365 / 1000 * rate;
       $('#rc-kwh').textContent = num(kwhMonth, 1) + ' kWh';
       $('#rc-month').textContent = inr(month);
       $('#rc-year').textContent = inr(year);
@@ -176,25 +180,25 @@
       var body = $('#fc-body');
       body.innerHTML = '';
       var priced = modelsWith('filter_price_inr');
-      priced.filter(function (m) { return m.filter_life_hours; }).forEach(function (m) {
+      priced.filter(function (m) { return m.filter_life_hours && m.filter_life_basis !== 'calendar'; }).forEach(function (m) {
         var perYear = m.filter_price_inr * (h * 365 / m.filter_life_hours);
         var tr = document.createElement('tr');
         var per1000 = m.filter_price_inr / m.filter_life_hours * 1000;
         tr.innerHTML =
           '<td><strong>' + m.name + '</strong><div class="micro muted">' + m.brand + '</div></td>' +
           '<td class="num" data-label="Filter price">' + inr(m.filter_price_inr) + '</td>' +
-          '<td class="num" data-label="Stated life">' + num(m.filter_life_hours / 8760 * 12, 0) + ' months</td>' +
+          '<td class="num" data-label="Stated life at these hours">' + num(m.filter_life_hours / (h * 365 / 12), 0) + ' months at ' + h + ' h/day</td>' +
           '<td class="num" data-label="Per 1,000 hours">' + inr(per1000) + '</td>' +
           '<td class="num" data-label="A year at these hours">' + inr(perYear) + '</td>';
         body.appendChild(tr);
       });
-      var rest = priced.filter(function (m) { return !m.filter_life_hours; });
+      var rest = priced.filter(function (m) { return !m.filter_life_hours || m.filter_life_basis === 'calendar'; });
       var el = $('#fc-priceonly');
       if (el) {
         el.innerHTML = rest.length
           ? '<p class="eyebrow" style="margin-bottom:8px">Price known, life not published</p>' +
             rest.map(function (m) { return '<div class="kv"><span>' + m.name + '</span><b>' + inr(m.filter_price_inr) + '</b></div>'; }).join('') +
-            '<p class="micro muted" style="margin-top:10px">Neither maker publishes a rated filter life for these, so there is no yearly figure. We do not estimate one.</p>'
+            '<p class="micro muted" style="margin-top:10px">These makers publish a price but no rated life in run-hours \u2014 either no life at all, or a life stated in calendar years, which cannot honestly be turned into run-hours. So there is no yearly figure. We do not estimate one.</p>'
           : '';
       }
     }
@@ -205,9 +209,10 @@
   /* ---------- room size ---------- */
   var rs = $('#rs');
   if (rs) {
-    var area = $('#rs-area', rs), height = $('#rs-height', rs), ach = $('#rs-ach', rs);
+    var area = $('#rs-area', rs), height = $('#rs-height', rs), ach = $('#rs-ach', rs), sqftIn = $('#rs-area-sqft', rs);
     function renderRoom() {
       var a = parseFloat(area.value) || 0, ht = parseFloat(height.value) || 0, n = parseFloat(ach.value) || 0;
+      if (sqftIn && document.activeElement !== sqftIn) sqftIn.value = Math.round(a * 10.764);
       var need = a * ht * n;
       $('#rs-need').textContent = num(need, 0) + ' m³/h';
       var fits = (D.purifiers || []).filter(function (m) { return m.cadr_m3h && m.cadr_m3h >= need; })
@@ -228,6 +233,7 @@
       if (head) head.textContent = fits.length + ' of ' + (D.purifiers || []).length + ' models in our table clear ' + num(need, 0) + ' m³/h.';
     }
     [area, height, ach].forEach(function (el) { el.addEventListener('input', renderRoom); el.addEventListener('change', renderRoom); });
+    if (sqftIn) sqftIn.addEventListener('input', function () { area.value = ((parseFloat(sqftIn.value) || 0) / 10.764).toFixed(1); renderRoom(); });
     $$('[data-area]', rs).forEach(function (b) {
       b.addEventListener('click', function () { area.value = b.getAttribute('data-area'); renderRoom(); });
     });
@@ -238,6 +244,7 @@
   var ct = $('#ct');
   if (ct) {
     var ctArea = $('#ct-area'), ctHeight = $('#ct-height'), ctModel = $('#ct-model'), ctCadr = $('#ct-cadr'), ctHint = $('#ct-cadr-hint');
+    if (!ctModel.options.length) {
     (D.purifiers || []).filter(function (m) { return m.cadr_m3h; }).forEach(function (m) {
       var o = document.createElement('option');
       o.value = m.id; o.textContent = m.name + ' — ' + m.cadr_m3h + ' m³/h';
@@ -246,6 +253,7 @@
     var cus = document.createElement('option');
     cus.value = 'custom'; cus.textContent = 'Another purifier (enter CADR)';
     ctModel.appendChild(cus);
+    }
     function cadrOf() {
       if (ctModel.value === 'custom') return parseFloat(ctCadr.value) || 0;
       var m = (D.purifiers || []).find(function (x) { return x.id === ctModel.value; });
@@ -304,7 +312,7 @@
     var YEARS = 5;
     var owModel = $('#ow-model', ow), owState = $('#ow-state', ow), owHours = $('#ow-hours', ow), owHoursOut = $('#ow-hours-out', ow);
     var costable = (D.purifiers || []).filter(function (m) {
-      return m.watts && m.price_inr && m.filter_price_inr && m.filter_life_hours;
+      return m.watts && m.price_inr && m.filter_price_inr && m.filter_life_hours && m.filter_life_basis !== 'calendar';
     });
     if (!owModel.options.length) {
       costable.forEach(function (m) {
@@ -346,6 +354,7 @@
         bar.children[1].style.width = (elec / total * 100) + '%';
         bar.children[2].style.width = (filters / total * 100) + '%';
       }
+      var owNote = $('#ow-rate-note'); if (owNote) owNote.textContent = (s && s.partial) ? 'Note: for ' + s.name + ' only slabs up to 100 units a month could be verified, so this rate will understate the electricity cost \u2014 treat the total as a floor.' : '';
       $('#ow-formula').textContent = m.name + ' at ' + inr(m.price_inr) + ', ' + m.watts + ' W for ' + h +
         ' hours a day on ' + (s ? s.name : 'your state') + "'s ₹" + rate.toFixed(2) + ' a unit, and ' + changes +
         (changes === 0 ? ' (the filter in the box lasts the five years at this runtime)' :
@@ -357,86 +366,6 @@
     owRender();
   }
 
-  /* ---------- home: current AQI ---------- */
-  var aqw = $('#aqw');
-  if (aqw) {
-    var awCity = $('#aqw-city', aqw), awVal = $('#aqw-val', aqw), awBand = $('#aqw-band', aqw),
-      awAge = $('#aqw-age', aqw), awSel = $('#aqw-switch', aqw), awBtn = $('#aqw-locate', aqw);
-    var AW = null;
-
-    function awBandName(a) {
-      var bs = D.bands || [];
-      for (var i = 0; i < bs.length; i++) { if (a <= bs[i].aqi_max) return bs[i].name; }
-      return '';
-    }
-    function awAgeText(iso) {
-      var t = Date.parse(iso);
-      if (isNaN(t)) return '';
-      var m = Math.round((Date.now() - t) / 60000);
-      if (m < 2) return 'just now';
-      if (m < 60) return m + ' min ago';
-      var h = Math.round(m / 60);
-      if (h < 48) return h + (h === 1 ? ' hour ago' : ' hours ago');
-      return Math.round(h / 24) + ' days ago';
-    }
-    function awName(slug) {
-      var c = (D.cities || []).filter(function (x) { return x.slug === slug; })[0];
-      return c ? c.name : slug;
-    }
-    function awKm(a, b, c, d) {
-      var R = 6371, rad = Math.PI / 180;
-      var dLat = (c - a) * rad, dLon = (d - b) * rad;
-      var h = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-        Math.cos(a * rad) * Math.cos(c * rad) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
-      return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
-    }
-    /* Never invents a number: no reading for the city, or no file at all, and the
-       strip stays hidden. */
-    function awRender(slug) {
-      var r = AW && AW.cities ? AW.cities[slug] : null;
-      if (!r || typeof r.aqi !== 'number' || isNaN(r.aqi)) { aqw.hidden = true; return; }
-      awCity.textContent = awName(slug);
-      awVal.textContent = 'AQI ' + r.aqi;
-      awBand.textContent = awBandName(r.aqi);
-      awAge.textContent = (r.station ? r.station + ', ' : '') + awAgeText(r.observed_at);
-      aqw.hidden = false;
-    }
-    fetch('aqi-current.json', { cache: 'no-store' })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) {
-        if (!d || !d.cities) return;
-        AW = d;
-        Object.keys(d.cities).forEach(function (slug) {
-          var o = document.createElement('option');
-          o.value = slug; o.textContent = awName(slug);
-          awSel.appendChild(o);
-        });
-        var first = d.cities.delhi ? 'delhi' : Object.keys(d.cities)[0];
-        if (first) { awSel.value = first; awRender(first); }
-      })
-      .catch(function () { /* stays hidden */ });
-
-    awSel.addEventListener('change', function () { awRender(awSel.value); });
-    if (awBtn && navigator.geolocation) {
-      awBtn.addEventListener('click', function () {
-        awBtn.disabled = true;
-        navigator.geolocation.getCurrentPosition(function (pos) {
-          awBtn.disabled = false;
-          var best = null, bd = Infinity;
-          (D.cities || []).forEach(function (c) {
-            if (c.lat === null || c.lon === null || c.lat === undefined || c.lon === undefined) return;
-            if (!AW || !AW.cities[c.slug]) return;
-            var d = awKm(pos.coords.latitude, pos.coords.longitude, c.lat, c.lon);
-            if (d < bd) { bd = d; best = c; }
-          });
-          if (!best) return;
-          awSel.value = best.slug;
-          awRender(best.slug);
-        }, function () { awBtn.disabled = false; });
-      });
-    }
-  }
-
   /* ---------- AQI check ---------- */
   var ac = $('#ac');
   if (ac) {
@@ -446,14 +375,16 @@
       return bands[bands.length - 1];
     }
     var citySel = $('#ac-city', ac), aqiIn = $('#ac-aqi', ac);
-    (D.cities || []).forEach(function (c) {
-      var o = document.createElement('option');
-      o.value = c.slug; o.textContent = c.name + ' — ' + c.pm25_2025 + ' µg/m³ (2025)';
-      citySel.appendChild(o);
-    });
-    var any = document.createElement('option');
-    any.value = ''; any.textContent = 'Not listed — I will type my own AQI';
-    citySel.appendChild(any);
+    if (!citySel.options.length) {
+      (D.cities || []).forEach(function (c) {
+        var o = document.createElement('option');
+        o.value = c.slug; o.textContent = c.name + ' — ' + c.pm25_2025 + ' µg/m³ (2025)';
+        citySel.appendChild(o);
+      });
+      var any = document.createElement('option');
+      any.value = ''; any.textContent = 'Not listed — I will type my own AQI';
+      citySel.appendChild(any);
+    }
 
     /* A city figure is a yearly average, so it is read against the yearly WHO
        guideline. CPCB's bands describe a daily reading and are never applied to it. */
@@ -481,7 +412,7 @@
       $('#ac-caption').textContent = 'Your AQI reading: ' + a + '. CPCB bands are built on PM2.5 and PM10 breakpoints for a daily reading.';
     }
     citySel.addEventListener('change', fromCity);
-    aqiIn.addEventListener('input', function () { if (aqiIn.value !== '') fromAqi(); });
+    aqiIn.addEventListener('input', function () { if (aqiIn.value === '') { if (citySel.value) fromCity(); else { $('#ac-out').innerHTML = ''; $('#ac-caption').textContent = ''; } } else fromAqi(); });
     if (D.cities && D.cities.length) { citySel.value = 'delhi'; fromCity(); }
   }
 })();

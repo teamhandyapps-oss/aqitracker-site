@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en-IN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,16 +9,31 @@
 <meta property="og:title" content="Room size to CADR calculator for air purifiers — AQI Tracker">
 <meta property="og:description" content="Work out the CADR a room needs from its floor area, ceiling height and air changes an hour, then see which purifiers sold in India meet it.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://aqitracker.com/room-size.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Room size to CADR calculator for air purifiers — AQI Tracker">
+<meta name="twitter:description" content="Work out the CADR a room needs from its floor area, ceiling height and air changes an hour, then see which purifiers sold in India meet it.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
 <meta name="theme-color" content="#FFFFFF">
 <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Room size to CADR calculator for air purifiers", "item": "https://aqitracker.com/room-size.html"}]}, {"@type": "WebApplication", "name": "Room size to CADR calculator for air purifiers", "url": "https://aqitracker.com/room-size.html", "description": "Work out the CADR a room needs from its floor area, ceiling height and air changes an hour, then see which purifiers sold in India meet it.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "en-IN", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "isAccessibleForFree": true}]}</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
 <nav class="nav-links">
@@ -26,23 +41,26 @@
 <a href="filter-cost.html">Filters</a>
 <a href="room-size.html" aria-current="page">Room size</a>
 <a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
 <a href="aqi-check.html">AQI check</a>
 <a href="data.html">Data</a>
 </nav>
 <button class="theme-btn" type="button" aria-label="Switch to dark">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
 </button>
 </div></header>
-<main>
+<main id="main">
 <section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <span aria-current="page">Room size to CADR calculator for air purifiers</span></nav>
 <p class="eyebrow">03 — Room size</p>
 <h1 style="margin-top:16px;max-width:14ch">Size it to the room.</h1>
 <p class="lede" style="margin-top:22px">A room needs a certain volume of clean air an hour. That number is CADR in cubic metres per hour. Manufacturers publish CADR, so this is arithmetic rather than advice.</p>
 </div></section>
 <section style="padding-top:0"><div class="wrap"><div class="grid-2">
 <div class="panel" id="rs">
+  <div class="field"><label for="rs-area-sqft">Floor area (sq ft)</label><input id="rs-area-sqft" type="number" min="40" max="2150" step="1" value="151"><p class="hint">Most Indian listings think in square feet; the calculator works in m² and keeps the two in sync.</p></div>
   <div class="field"><label for="rs-area">Floor area (m²)</label><input id="rs-area" type="number" min="4" max="200" step="1" value="14">
-  <div class="chips" style="margin-top:10px"><button type="button" class="chip" data-area="10">Bedroom, 10 m²</button><button type="button" class="chip" data-area="14">Bedroom, 14 m²</button><button type="button" class="chip" data-area="22">Living room, 22 m²</button><button type="button" class="chip" data-area="32">Hall, 32 m²</button></div></div>
+  <div class="chips" style="margin-top:10px"><button type="button" class="chip" data-area="10">Bedroom, 10 m² (108 sq ft)</button><button type="button" class="chip" data-area="14">Bedroom, 14 m² (151 sq ft)</button><button type="button" class="chip" data-area="22">Living room, 22 m² (237 sq ft)</button><button type="button" class="chip" data-area="32">Hall, 32 m² (344 sq ft)</button></div></div>
   <div class="field"><label for="rs-height">Ceiling height (m)</label><input id="rs-height" type="number" min="2" max="5" step="0.1" value="2.8"></div>
   <div class="field"><label for="rs-ach">Air changes an hour</label><select id="rs-ach">
     <option value="4">4 — light use, clean air outside</option>
@@ -52,9 +70,9 @@
 </div>
 <div class="panel">
   <p class="eyebrow">You need</p>
-  <p class="figure" id="rs-need" style="margin-top:10px">—</p>
-  <p class="small muted" id="rs-count" style="margin-top:16px"></p>
-  <div class="result" id="rs-list"></div>
+  <p class="figure" id="rs-need" style="margin-top:10px" aria-live="polite">196 m³/h</p>
+  <p class="small muted" id="rs-count" style="margin-top:16px">8 of 8 models in our table clear 196 m³/h.</p>
+  <div class="result" id="rs-list"><div class="kv"><span>Xiaomi Smart Air Purifier 4 Compact <span class="micro muted">230 m³/h</span></span><b>₹6,699</b></div><div class="kv"><span>Xiaomi Smart Air Purifier 4 Lite <span class="micro muted">360 m³/h</span></span><b>₹9,990</b></div><div class="kv"><span>Coway AirMega 100 (AP-0823E) <span class="micro muted">240 m³/h</span></span><b>₹11,999</b></div><div class="kv"><span>Philips 1000 Series AC1711 <span class="micro muted">300 m³/h</span></span><b>₹14,799</b></div><div class="kv"><span>Coway AirMega 150 (AP-1019C) <span class="micro muted">303 m³/h</span></span><b>₹17,999</b></div><div class="kv"><span>Philips 4200 Series AC4221 <span class="micro muted">600 m³/h</span></span><b>₹26,499</b></div><div class="kv"><span>Coway AirMega 250 (AP-1720H) <span class="micro muted">261 m³/h</span></span><b>₹31,999</b></div><div class="kv"><span>Sharp FX-J80M-H <span class="micro muted">480 m³/h</span></span><b>₹35,990</b></div></div>
 </div>
 </div>
 <div style="margin-top:40px" id="conv">
@@ -72,7 +90,7 @@
 <p class="eyebrow">Air changes</p>
 <h2 style="margin-top:12px;max-width:30ch">Why 5 changes an hour is the usual bedroom number</h2>
 <div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
-<thead><tr><th>Air changes an hour</th><th>What it suits</th></tr></thead>
+<thead><tr><th scope="col">Air changes an hour</th><th scope="col">What it suits</th></tr></thead>
 <tbody>
 <tr><td data-label="ACH"><strong>4</strong></td><td class="small">Clean outdoor air, a room used in the day, no allergy in the house.</td></tr>
 <tr><td data-label="ACH"><strong>5</strong></td><td class="small">A bedroom overnight. The default here, and the one most sizing guides use.</td></tr>
@@ -80,7 +98,7 @@
 </tbody></table></div>
 <p class="micro muted" style="margin-top:12px">These are conventions, not regulations. Nothing in Indian building code sets a number for a domestic air purifier, so we use the range that equipment sizing guides use and say so.</p>
 </div>
-<p class="note" style="margin-top:28px">CADR is measured at the purifier's top speed, which is the loudest setting. A unit that only just meets the number will spend its life at full blast. Some headroom is worth paying for in a bedroom. To turn a CADR into minutes, use the <a href="clear-time.html" style="text-decoration:underline">clear-time calculator</a>.</p>
+<p class="note" style="margin-top:28px">CADR is measured at the purifier's top speed, which is the loudest setting. A unit that only just meets the number will spend its life at full blast. Some headroom is worth paying for in a bedroom. For how loud top speed actually is, see <a href="noise.html" style="text-decoration:underline">noise levels by model</a>. To turn a CADR into minutes, use the <a href="clear-time.html" style="text-decoration:underline">clear-time calculator</a>.</p>
 </div></section>
 </main>
 <footer><div class="wrap foot">
@@ -90,8 +108,7 @@ Understand your air. Calculate what cleaner air costs.<br>
 Purifier maths for Indian homes. Built on published specs and state tariff orders.
 </div>
 <div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
-<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a></div>
-<div class="foot-badge" style="flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a href="https://postlaunchkit.com/directory/aqi-tracker/" target="_blank" rel="noopener"><img src="assets/badge-postlaunchkit.svg" alt="Listed on PostLaunchKit" width="120" height="40"></a><a href="https://lemonlaunch.dev/other/aqi-tracker" target="_blank" rel="noopener"><img src="https://lemonlaunch.dev/badge/lemonlaunch-badge-light.svg" alt="Featured on LemonLaunch" width="188" height="56"></a><a href="https://thesaasdir.com/product/aqi-tracker?ref=badge" rel="dofollow"><img src="https://thesaasdir.com/badge/aqi-tracker.svg" alt="Featured on TheSaaSDir" width="182" height="46"></a><a href="https://bricklaun.ch/other/aqi-tracker" target="_blank" rel="noopener"><img src="https://bricklaun.ch/badge/brick-launch-badge-a-light.svg" alt="Featured on Brick Launch" width="140" height="54"></a><a href="https://launchstreak.dev/other/aqi-tracker" target="_blank" rel="noopener"><img src="https://launchstreak.dev/badge/launch-streak-badge-light.svg" alt="Launched on Launch Streak" width="188" height="56"></a><a href="https://indielineup.com/product/aqi-tracker?ref=badge" rel="dofollow"><img src="https://indielineup.com/badge/aqi-tracker.svg" alt="Featured on IndieLineup" width="182" height="46"></a></div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
 </div></footer>
 <script src="assets/data.js"></script>
 <script src="assets/app.js" defer></script>

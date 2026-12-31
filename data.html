@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en-IN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,16 +9,31 @@
 <meta property="og:title" content="Sources and method — AQI Tracker">
 <meta property="og:description" content="Every purifier figure, electricity tariff and air-quality number on this site, with the page it was read from and the date.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://aqitracker.com/data.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sources and method — AQI Tracker">
+<meta name="twitter:description" content="Every purifier figure, electricity tariff and air-quality number on this site, with the page it was read from and the date.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
 <meta name="theme-color" content="#FFFFFF">
 <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Sources and method", "item": "https://aqitracker.com/data.html"}]}, {"@type": "Dataset", "name": "Sources and method", "url": "https://aqitracker.com/data.html", "description": "Every purifier figure, electricity tariff and air-quality number on this site, with the page it was read from and the date.", "inLanguage": "en-IN", "dateModified": "2026-12-31", "creator": {"@type": "Organization", "name": "AQI Tracker"}, "spatialCoverage": {"@type": "Place", "name": "India"}}]}</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap nav-in">
 <a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
 <nav class="nav-links">
@@ -26,15 +41,17 @@
 <a href="filter-cost.html">Filters</a>
 <a href="room-size.html">Room size</a>
 <a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
 <a href="aqi-check.html">AQI check</a>
 <a href="data.html" aria-current="page">Data</a>
 </nav>
 <button class="theme-btn" type="button" aria-label="Switch to dark">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
 </button>
 </div></header>
-<main>
+<main id="main">
 <section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <span aria-current="page">Sources and method</span></nav>
 <p class="eyebrow">Sources and method</p>
 <h1 style="margin-top:16px;max-width:22ch">Every number, and where it came from.</h1>
 <p class="lede" style="margin-top:22px">Read on 2026-12-27. Prices move, stock moves, and tariff orders get superseded — the date matters as much as the figure.</p>
@@ -44,7 +61,7 @@
 <h2>Purifiers</h2>
 <p class="small muted" style="margin-top:10px">Price, CADR, wattage, coverage and filter figures, each with the page it was read from.</p>
 <div class="table-wrap" style="margin-top:22px"><table class="cards-sm">
-<thead><tr><th>Model</th><th class="num">Price</th><th class="num">CADR</th><th class="num">Watts</th><th class="num">Filter</th><th>Sources</th></tr></thead>
+<thead><tr><th scope="col">Model</th><th scope="col" class="num">Price</th><th scope="col" class="num">CADR</th><th scope="col" class="num">Watts</th><th scope="col" class="num">Filter</th><th scope="col">Sources</th></tr></thead>
 <tbody>
 <tr>
 <td><strong>Xiaomi Smart Air Purifier 4 Compact</strong><div class="micro muted">Xiaomi</div></td>
@@ -118,7 +135,7 @@
 <h2>Electricity tariffs</h2>
 <p class="small muted" style="margin-top:10px">Domestic base energy-charge slabs for FY 2026-27, with the order behind each one. Fixed charges, duty and fuel surcharges are separate and listed per state.</p>
 <div class="table-wrap" style="margin-top:22px"><table class="cards-sm">
-<thead><tr><th>State</th><th>Slabs (₹/kWh)</th><th>Order and effective date</th></tr></thead>
+<thead><tr><th scope="col">State</th><th scope="col">Slabs (₹/kWh)</th><th scope="col">Order and effective date</th></tr></thead>
 <tbody>
 <tr>
 <td><strong>Delhi</strong><div class="micro muted">BRPL, BYPL, TPDDL</div></td>
@@ -186,14 +203,14 @@
 <td class="small">TGERC RST Order FY 2026-27 (O.P. Nos. 79 &amp; 80 of 2025)<div class="micro muted">TGERC RST order FY 2026-27</div><div class="micro muted">Duty: Payable extra, amount not in the order · Fuel: FSA/FCA extra under TGERC Regulation No. 2 of 2023 · Fixed: From Rs 10</div></td>
 </tr>
 </tbody></table></div>
-<p class="micro muted" style="margin-top:12px">Compiled from the official orders indexed at <a href="https://www.energymap.in/tariffs" style="text-decoration:underline">India Energy Atlas</a> on 2026-12-27. Tamil Nadu's order is over a year old and West Bengal's is from 2025; both remain in force. Haryana's higher slabs could not be verified, so only the first two are shown.</p>
+<p class="micro muted" style="margin-top:12px">Compiled from the official orders indexed at <a href="https://www.energymap.in/tariffs" style="text-decoration:underline">India Energy Atlas</a> on 2026-12-27. Tamil Nadu's order is over a year old and West Bengal's is from 2025; both remain in force. Haryana's and Telangana's higher slabs could not be verified, so only slabs up to 100 units a month are shown for those two states; do not read them as 300-unit rates.</p>
 </div></section>
 
 <section><div class="wrap">
 <h2>Air quality</h2>
 <p class="small muted" style="margin-top:10px">The ten Indian cities with the highest 2025 annual average PM2.5 in IQAir's ranking, with New Delhi merged into Delhi because they are the same urban area.</p>
 <div class="table-wrap" style="margin-top:22px"><table class="cards-sm">
-<thead><tr><th>City</th><th class="num">PM2.5 2025</th><th class="num">PM2.5 2024</th><th class="num">World rank</th></tr></thead>
+<thead><tr><th scope="col">City</th><th scope="col" class="num">PM2.5 2025</th><th scope="col" class="num">PM2.5 2024</th><th scope="col" class="num">World rank</th></tr></thead>
 <tbody>
 <tr><td><strong>Loni</strong><div class="micro muted">Uttar Pradesh</div></td><td class="num" data-label="PM2.5 2025">112.5</td><td class="num" data-label="PM2.5 2024">91.7</td><td class="num" data-label="World rank">1</td></tr>
 <tr><td><strong>Byrnihat</strong><div class="micro muted">Meghalaya</div></td><td class="num" data-label="PM2.5 2025">101.1</td><td class="num" data-label="PM2.5 2024"><span class="dash">—</span></td><td class="num" data-label="World rank">3</td></tr>
@@ -220,10 +237,9 @@ Understand your air. Calculate what cleaner air costs.<br>
 Purifier maths for Indian homes. Built on published specs and state tariff orders.
 </div>
 <div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
-<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a></div>
-<div class="foot-badge" style="flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a href="https://postlaunchkit.com/directory/aqi-tracker/" target="_blank" rel="noopener"><img src="assets/badge-postlaunchkit.svg" alt="Listed on PostLaunchKit" width="120" height="40"></a><a href="https://lemonlaunch.dev/other/aqi-tracker" target="_blank" rel="noopener"><img src="https://lemonlaunch.dev/badge/lemonlaunch-badge-light.svg" alt="Featured on LemonLaunch" width="188" height="56"></a><a href="https://thesaasdir.com/product/aqi-tracker?ref=badge" rel="dofollow"><img src="https://thesaasdir.com/badge/aqi-tracker.svg" alt="Featured on TheSaaSDir" width="182" height="46"></a><a href="https://bricklaun.ch/other/aqi-tracker" target="_blank" rel="noopener"><img src="https://bricklaun.ch/badge/brick-launch-badge-a-light.svg" alt="Featured on Brick Launch" width="140" height="54"></a><a href="https://launchstreak.dev/other/aqi-tracker" target="_blank" rel="noopener"><img src="https://launchstreak.dev/badge/launch-streak-badge-light.svg" alt="Launched on Launch Streak" width="188" height="56"></a><a href="https://indielineup.com/product/aqi-tracker?ref=badge" rel="dofollow"><img src="https://indielineup.com/badge/aqi-tracker.svg" alt="Featured on IndieLineup" width="182" height="46"></a></div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
 </div></footer>
-<script src="assets/data.js"></script>
+<script src="assets/theme.js" defer></script>
 
 </body>
 </html>
