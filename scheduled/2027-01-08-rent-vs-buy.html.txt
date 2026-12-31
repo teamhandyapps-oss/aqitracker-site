@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renting for one winter vs buying — AQI Tracker</title>
+<meta name="description" content="A season's rental in Delhi was about ₹2,900-₹3,500 in Nov 2026. Buying starts at ₹6,699 plus filters. What one winter, two winters and five winters really cost each way.">
+<link rel="canonical" href="https://aqitracker.com/rent-vs-buy.html">
+<meta property="og:title" content="Renting for one winter vs buying — AQI Tracker">
+<meta property="og:description" content="A season's rental in Delhi was about ₹2,900-₹3,500 in Nov 2026. Buying starts at ₹6,699 plus filters. What one winter, two winters and five winters really cost each way.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/rent-vs-buy.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Renting for one winter vs buying — AQI Tracker">
+<meta name="twitter:description" content="A season's rental in Delhi was about ₹2,900-₹3,500 in Nov 2026. Buying starts at ₹6,699 plus filters. What one winter, two winters and five winters really cost each way.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Renting for one winter vs buying", "item": "https://aqitracker.com/rent-vs-buy.html"}]}, {"@type": "Article", "headline": "Renting for one winter vs buying", "description": "A season's rental in Delhi was about ₹2,900-₹3,500 in Nov 2026. Buying starts at ₹6,699 plus filters. What one winter, two winters and five winters really cost each way.", "url": "https://aqitracker.com/rent-vs-buy.html", "inLanguage": "en-IN", "datePublished": "2027-01-08", "dateModified": "2027-01-08", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does it cost to rent an air purifier in Delhi?", "acceptedAnswer": {"@type": "Answer", "text": "In a November 2026 reading, seasonal rentals were about ₹2,900–₹3,500 for four months plus a refundable deposit. Prices and stock change fast in season, so treat that as a dated snapshot and check the rental page before booking."}}, {"@type": "Question", "name": "After how many winters does buying beat renting?", "acceptedAnswer": {"@type": "Answer", "text": "Against a mid-range rental it is roughly two winters; against the cheapest rental, closer to three — and the bought machine is still yours afterwards. The filter you eventually buy is the swing factor."}}, {"@type": "Question", "name": "Is renting cheaper for a single winter?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes on cash outlay: about ₹2,900–₹3,500 of rent versus ₹6,699–₹14,799 to buy, even before filters. If you know you will be there next winter too, run the two-winter maths before deciding."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">Renting for one winter vs buying</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">Rent a purifier for one winter, or buy one?</h1>
+<p class="lede" style="margin-top:22px">Renting sounds cheap until the second winter. Buying sounds expensive until you price the filter. Here is both sides over one, two and five winters, using rental prices read in November 2026 and our own sourced machine and filter prices — dated, so you can judge for yourself.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-08">Published 8 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>The rental prices we read (November 2026)</h2>
+<p class="small muted" style="margin-top:12px">Delhi rental listings change often and stock sells out in season. These are dated snapshots, not live quotes — check the rental page before booking anything.</p>
+<div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
+<thead><tr><th scope="col">Rental (Nov 2026 reading)</th><th scope="col">About 4 months</th><th scope="col">Deposit (refundable)</th></tr></thead>
+<tbody>
+<tr><td>Rentomojo — basic unit</td><td class="num" data-label="4 months">₹2,900</td><td class="num" data-label="Deposit">₹749</td></tr>
+<tr><td>Rentomojo — Honeywell V2 class</td><td class="num" data-label="4 months">₹3,456</td><td class="num" data-label="Deposit">₹864</td></tr>
+<tr><td>Voorent — seasonal plans</td><td class="num" data-label="4 months">about ₹3,500–₹5,000</td><td class="num" data-label="Deposit">none listed</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Rental terms read from the companies' Delhi pages on 18 November 2026, as compiled by BachatPaisa the same day. GST, delivery and minimum-tenure rules vary; deposits shown separately because they come back.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Now the buying side, from our own table</h2>
+<div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
+<thead><tr><th scope="col">You buy (one machine)</th><th scope="col">Machine</th><th scope="col">One winter's power*</th><th scope="col">Filter when due</th></tr></thead>
+<tbody>
+<tr><td>Xiaomi 4 Compact (230 m³/h)</td><td class="num" data-label="Machine">₹6,699</td><td class="num" data-label="Winter power"><span class="dash">— (no wattage published)</span></td><td class="num" data-label="Filter"><span class="dash">not published</span></td></tr>
+<tr><td>Xiaomi 4 Lite (360 m³/h)</td><td class="num" data-label="Machine">₹9,990</td><td class="num" data-label="Winter power">about ₹143</td><td class="num" data-label="Filter">₹3,192 when due</td></tr>
+<tr><td>Philips AC1711 (300 m³/h)</td><td class="num" data-label="Machine">₹14,799</td><td class="num" data-label="Winter power">about ₹117</td><td class="num" data-label="Filter">₹4,995 when due</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">*120 winter days × 8 hours a day at Delhi's ₹4.50 a unit, using the maker's stated watts. Machine and filter prices read 27–29 December 2026. Two of these three publish no filter life, so the honest column is “when due”, not a yearly figure.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">Over two winters</h2>
+<p class="small" style="margin-top:12px">Renting the cheapest unit twice costs about ₹5,800 in rent (deposits returned). Buying the 4 Lite once costs ₹9,990 + two winters of power (about ₹286) ≈ ₹10,276 — and you still own the machine, with its first filter likely still going if you only run winters.</p>
+<p class="small muted" style="margin-top:12px">Against a mid-range rental (₹3,456 a season), two winters of rent is ₹6,912 — closing on the purchase price, while the bought machine has years left. Against the very cheapest no-name rental, buying takes closer to three winters to break even, and that rental's CADR often is not even listed. Always ask which.</p></div>
+<div class="panel"><h2 class="eyebrow">So who should rent?</h2>
+<ul class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px"><strong>Rent</strong> if you are in the city for one winter, live in a rented flat you will leave, or want to test whether you actually run it daily.</li>
+<li style="margin-bottom:8px"><strong>Buy</strong> if you will stay, run it every winter (or all year), and will actually change the filter on schedule.</li>
+<li style="margin-bottom:8px"><strong>Either way</strong>, ask the filter question first: who supplies it, what does it cost, and who changes it? That answer decides the real cost more than rent-versus-price.</li>
+</ul>
+<p class="small muted" style="margin-top:12px">See also our <a href="winter-only-cost.html" style="text-decoration:underline">winter-only cost page</a> for how five winters of ownership maths out.</p></div>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>How much does it cost to rent an air purifier in Delhi?</h3><p class="small muted" style="margin-top:10px">In a November 2026 reading, seasonal rentals were about ₹2,900–₹3,500 for four months plus a refundable deposit. Prices and stock change fast in season, so treat that as a dated snapshot and check the rental page before booking.</p></div><div class="panel"><h3>After how many winters does buying beat renting?</h3><p class="small muted" style="margin-top:10px">Against a mid-range rental it is roughly two winters; against the cheapest rental, closer to three — and the bought machine is still yours afterwards. The filter you eventually buy is the swing factor.</p></div><div class="panel"><h3>Is renting cheaper for a single winter?</h3><p class="small muted" style="margin-top:10px">Usually yes on cash outlay: about ₹2,900–₹3,500 of rent versus ₹6,699–₹14,799 to buy, even before filters. If you know you will be there next winter too, run the two-winter maths before deciding.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://bachatpaisa.in/air-purifier-on-rent-delhi/" style="text-decoration:underline">BachatPaisa — rental terms read on Delhi rental pages, 18 Nov 2026</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/budget-air-purifiers.html" style="text-decoration:underline">Our model table — machine and filter prices read Dec 2026</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/winter-only-cost.html" style="text-decoration:underline">Our winter-only cost page</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

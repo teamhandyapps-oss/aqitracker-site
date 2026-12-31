@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean air per watt, and per rupee — AQI Tracker</title>
+<meta name="description" content="Divide CADR by watts and by price, and purifiers rank very differently. Clean air per watt: Philips models lead, one Coway trails. Price per CADR: the Xiaomi 4 Lite is cheapest clean air on sale.">
+<link rel="canonical" href="https://aqitracker.com/cadr-per-watt.html">
+<meta property="og:title" content="Clean air per watt, and per rupee — AQI Tracker">
+<meta property="og:description" content="Divide CADR by watts and by price, and purifiers rank very differently. Clean air per watt: Philips models lead, one Coway trails. Price per CADR: the Xiaomi 4 Lite is cheapest clean air on sale.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/cadr-per-watt.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clean air per watt, and per rupee — AQI Tracker">
+<meta name="twitter:description" content="Divide CADR by watts and by price, and purifiers rank very differently. Clean air per watt: Philips models lead, one Coway trails. Price per CADR: the Xiaomi 4 Lite is cheapest clean air on sale.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Clean air per watt, and per rupee", "item": "https://aqitracker.com/cadr-per-watt.html"}]}, {"@type": "Article", "headline": "Clean air per watt, and per rupee", "description": "Divide CADR by watts and by price, and purifiers rank very differently. Clean air per watt: Philips models lead, one Coway trails. Price per CADR: the Xiaomi 4 Lite is cheapest clean air on sale.", "url": "https://aqitracker.com/cadr-per-watt.html", "inLanguage": "en-IN", "datePublished": "2027-01-01", "dateModified": "2027-01-01", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good CADR per watt for an air purifier?", "acceptedAnswer": {"@type": "Answer", "text": "There is no official Indian label. As a rough guide, the better machines in our table deliver about 11 m³/h of clean air per watt at full speed, and a US ENERGY STAR floor works out to roughly 7.5–9.5 m³/h per watt depending on size. Below about 5, ask why the machine draws so much power for so little clean air."}}, {"@type": "Question", "name": "Why publish price per CADR instead of price?", "acceptedAnswer": {"@type": "Answer", "text": "Because purifiers are different sizes. A ₹26,499 machine with 600 m³/h CADR (₹44 per unit of clean air) can be better value than a ₹11,999 machine with 240 m³/h (₹50 per unit) — if your room actually needs the bigger machine."}}, {"@type": "Question", "name": "Can I work out clean air per watt for any purifier?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the maker publishes both CADR and watts: divide CADR by watts. If either figure is not published — as with two models in our table — the honest answer is that nobody can work it out, and you should ask the seller before buying."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">Clean air per watt, and per rupee</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">The cheapest purifier is not always the cheapest clean air.</h1>
+<p class="lede" style="margin-top:22px">Two questions separate a good buy from a bad one, and neither is the sticker price. How much clean air do you get for each watt of power? And how much clean air do you get for each rupee you pay? Here are both, worked out for the eight purifiers in our table from the manufacturers' own published figures.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-01">Published 1 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>First, two plain words</h2>
+<p class="small muted" style="margin-top:12px"><strong>CADR</strong> is how much clean air a purifier delivers in an hour, in cubic metres per hour (m³/h). Bigger CADR cleans a bigger room, or the same room faster. <strong>Watts</strong> is how much electricity it draws at full speed. Divide CADR by watts and you get clean air per watt — a simple efficiency score.</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th scope="col">Purifier</th><th scope="col">CADR</th><th scope="col">Watts</th><th scope="col">Clean air per watt</th><th scope="col">Price</th><th scope="col">Price per m³/h of CADR</th></tr></thead>
+<tbody>
+<tr><td><strong>Philips 1000 Series AC1711</strong></td><td class="num" data-label="CADR">300</td><td class="num" data-label="Watts">27 W</td><td class="num" data-label="Clean air per watt"><strong>11.1</strong></td><td class="num" data-label="Price">₹14,799</td><td class="num" data-label="Price per CADR">₹49</td></tr>
+<tr><td><strong>Philips 4200 Series AC4221</strong></td><td class="num" data-label="CADR">600</td><td class="num" data-label="Watts">54 W</td><td class="num" data-label="Clean air per watt"><strong>11.1</strong></td><td class="num" data-label="Price">₹26,499</td><td class="num" data-label="Price per CADR">₹44</td></tr>
+<tr><td><strong>Xiaomi Smart Air Purifier 4 Lite</strong></td><td class="num" data-label="CADR">360</td><td class="num" data-label="Watts">33 W</td><td class="num" data-label="Clean air per watt"><strong>10.9</strong></td><td class="num" data-label="Price">₹9,990</td><td class="num" data-label="Price per CADR"><strong>₹28</strong></td></tr>
+<tr><td><strong>Sharp FX-J80M-H</strong></td><td class="num" data-label="CADR">480</td><td class="num" data-label="Watts">48 W</td><td class="num" data-label="Clean air per watt">10.0</td><td class="num" data-label="Price">₹35,990</td><td class="num" data-label="Price per CADR">₹75</td></tr>
+<tr><td><strong>Coway AirMega 150</strong></td><td class="num" data-label="CADR">303</td><td class="num" data-label="Watts">38 W</td><td class="num" data-label="Clean air per watt">8.0</td><td class="num" data-label="Price">₹17,999</td><td class="num" data-label="Price per CADR">₹59</td></tr>
+<tr><td><strong>Coway AirMega 250</strong></td><td class="num" data-label="CADR">261</td><td class="num" data-label="Watts">64 W</td><td class="num" data-label="Clean air per watt"><strong>4.1</strong></td><td class="num" data-label="Price">₹31,999</td><td class="num" data-label="Price per CADR"><strong>₹123</strong></td></tr>
+<tr><td>Xiaomi 4 Compact / Coway 100</td><td class="num" data-label="CADR">230 / 240</td><td class="num" data-label="Watts"><span class="dash">not published</span></td><td class="num" data-label="Clean air per watt"><span class="dash">—</span></td><td class="num" data-label="Price">₹6,699 / ₹11,999</td><td class="num" data-label="Price per CADR">₹29 / ₹50</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Prices and specifications read from manufacturer/retailer pages on 27–29 December 2026; see the <a href="budget-air-purifiers.html" style="text-decoration:underline">model table</a> for source links. CADR is measured at top fan speed. Two models publish no wattage, so no efficiency score can be worked out for them — we leave a dash.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">What the numbers say</h2>
+<p class="small" style="margin-top:12px">Three models cluster at the top on efficiency: the two Philips machines and the Xiaomi 4 Lite each deliver about 11 cubic metres of clean air for every watt. The Coway AirMega 250 is the outlier — it draws the most power on this list (64 W) for the least CADR of the six, and costs ₹123 for every 1 m³/h of clean air, more than four times the Xiaomi Lite's ₹28.</p>
+<p class="small muted" style="margin-top:12px">That does not automatically make it a bad machine — efficiency is one number, not a verdict. But if a salesman tells you it is “bigger”, ask bigger in what sense. On published clean air per watt, it is the smallest here.</p></div>
+<div class="panel"><h2 class="eyebrow">A world benchmark, in plain words</h2>
+<p class="small" style="margin-top:12px">In the United States, ENERGY STAR certifies purifiers that deliver at least about 4.4 to 5.6 cubic feet of clean air per minute for every watt, depending on size. Converted to our units, that is roughly 7.5 to 9.5 m³/h per watt.</p>
+<p class="small muted" style="margin-top:12px">Read across our table with that ruler: the Philips pair and the Xiaomi Lite clear the top of that range; the Coway 150 sits inside it; the Coway 250 falls well below it. It is a rough cross-country yardstick, not an Indian standard — India has no such public efficiency label for purifiers yet, which is exactly why this arithmetic is worth doing yourself.</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>How to use this when you buy</h2>
+<div class="grid-3" style="margin-top:18px">
+<div class="panel"><p class="eyebrow">Rule 1</p><p class="small" style="margin-top:10px">Size first. A very efficient small purifier still cannot clean a large room. Use the <a href="room-size.html" style="text-decoration:underline">room size calculator</a> before comparing prices.</p></div>
+<div class="panel"><p class="eyebrow">Rule 2</p><p class="small" style="margin-top:10px">Among models big enough for your room, lower price per CADR usually means better value. And higher clean air per watt usually means a lower bill.</p></div>
+<div class="panel"><p class="eyebrow">Rule 3</p><p class="small" style="margin-top:10px">Then check the filter. Efficiency tells you about power; the <a href="filter-cost.html" style="text-decoration:underline">filter page</a> tells you about the bigger yearly cost.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>What is a good CADR per watt for an air purifier?</h3><p class="small muted" style="margin-top:10px">There is no official Indian label. As a rough guide, the better machines in our table deliver about 11 m³/h of clean air per watt at full speed, and a US ENERGY STAR floor works out to roughly 7.5–9.5 m³/h per watt depending on size. Below about 5, ask why the machine draws so much power for so little clean air.</p></div><div class="panel"><h3>Why publish price per CADR instead of price?</h3><p class="small muted" style="margin-top:10px">Because purifiers are different sizes. A ₹26,499 machine with 600 m³/h CADR (₹44 per unit of clean air) can be better value than a ₹11,999 machine with 240 m³/h (₹50 per unit) — if your room actually needs the bigger machine.</p></div><div class="panel"><h3>Can I work out clean air per watt for any purifier?</h3><p class="small muted" style="margin-top:10px">Yes, if the maker publishes both CADR and watts: divide CADR by watts. If either figure is not published — as with two models in our table — the honest answer is that nobody can work it out, and you should ask the seller before buying.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://aqitracker.com/budget-air-purifiers.html" style="text-decoration:underline">Model prices, CADR and wattages — our sourced table</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/data.html" style="text-decoration:underline">Sources and method</a></li><li style="margin-bottom:6px"><a href="https://www.in-air.in/blog/air-purifier-running-cost-india/" style="text-decoration:underline">InAir guide to purifier running costs and ENERGY STAR efficiency thresholds</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

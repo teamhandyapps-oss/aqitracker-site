@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When does your city need a purifier? — AQI Tracker</title>
+<meta name="description" content="Monthly PM2.5 for Delhi, Kolkata, Mumbai, Chennai, Hyderabad and Bengaluru in 2025. Delhi's worst month is 8 times its best; Bengaluru's is only 2.5 times. Month-by-month tables.">
+<link rel="canonical" href="https://aqitracker.com/city-seasonality.html">
+<meta property="og:title" content="When does your city need a purifier? — AQI Tracker">
+<meta property="og:description" content="Monthly PM2.5 for Delhi, Kolkata, Mumbai, Chennai, Hyderabad and Bengaluru in 2025. Delhi's worst month is 8 times its best; Bengaluru's is only 2.5 times. Month-by-month tables.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/city-seasonality.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="When does your city need a purifier? — AQI Tracker">
+<meta name="twitter:description" content="Monthly PM2.5 for Delhi, Kolkata, Mumbai, Chennai, Hyderabad and Bengaluru in 2025. Delhi's worst month is 8 times its best; Bengaluru's is only 2.5 times. Month-by-month tables.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "When does your city need a purifier?", "item": "https://aqitracker.com/city-seasonality.html"}]}, {"@type": "Article", "headline": "When does your city need a purifier?", "description": "Monthly PM2.5 for Delhi, Kolkata, Mumbai, Chennai, Hyderabad and Bengaluru in 2025. Delhi's worst month is 8 times its best; Bengaluru's is only 2.5 times. Month-by-month tables.", "url": "https://aqitracker.com/city-seasonality.html", "inLanguage": "en-IN", "datePublished": "2027-01-06", "dateModified": "2027-01-06", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which month is worst for air pollution in India?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the city. Delhi peaks in November (228 µg/m³ monthly average in 2025) and Kolkata in December (120). The four southern metros here peak in December or January, at much lower levels."}}, {"@type": "Question", "name": "Is a purifier useful in Bengaluru or Chennai at all?", "acceptedAnswer": {"@type": "Answer", "text": "Their 2025 annual averages (27.5 and 31.3 µg/m³) are still about 6 times the WHO annual guideline of 5, concentrated in winter months. Our city pages frame it honestly: usually not a household essential, but a reasonable targeted purchase for a bedroom on a busy road or a sensitive person."}}, {"@type": "Question", "name": "Why do monthly averages matter more than the yearly average?", "acceptedAnswer": {"@type": "Answer", "text": "Because filters and electricity are spent in specific months. A city at 99.6 for the year but 228 in November means your filter loads fastest then — planning by month avoids replacing a filter in the middle of the worst weeks."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">When does your city need a purifier?</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">Your city has a bad season. Here it is, month by month.</h1>
+<p class="lede" style="margin-top:22px">A yearly average hides the real story. Delhi's air in November is about eight times worse than in July. Bengaluru's swings much less. If you know your city's worst months, you know when a purifier earns its keep — and when you can give the filter a rest.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-06">Published 6 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>The shape of the year, city by city</h2>
+<div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
+<thead><tr><th scope="col">City (2025 average)</th><th scope="col">Worst month</th><th scope="col">Best month</th><th scope="col">Worst ÷ best</th></tr></thead>
+<tbody><tr><td><strong>Delhi</strong><div class="micro muted">2025 average 99.6</div></td><td class="num" data-label="Worst month">Nov · 228.4</td><td class="num" data-label="Best month">Jul · 28.0</td><td class="num" data-label="Worst ÷ best">8.2×</td></tr><tr><td><strong>Bengaluru</strong><div class="micro muted">2025 average 27.5</div></td><td class="num" data-label="Worst month">Dec · 43.8</td><td class="num" data-label="Best month">Sep · 16.8</td><td class="num" data-label="Worst ÷ best">2.6×</td></tr><tr><td><strong>Mumbai</strong><div class="micro muted">2025 average 34.2</div></td><td class="num" data-label="Worst month">Jan · 59.7</td><td class="num" data-label="Best month">Aug · 13.8</td><td class="num" data-label="Worst ÷ best">4.3×</td></tr><tr><td><strong>Chennai</strong><div class="micro muted">2025 average 31.3</div></td><td class="num" data-label="Worst month">Dec · 63.2</td><td class="num" data-label="Best month">Jul · 18.4</td><td class="num" data-label="Worst ÷ best">3.4×</td></tr><tr><td><strong>Hyderabad</strong><div class="micro muted">2025 average 33.3</div></td><td class="num" data-label="Worst month">Dec · 45.0</td><td class="num" data-label="Best month">Jul · 22.7</td><td class="num" data-label="Worst ÷ best">2.0×</td></tr><tr><td><strong>Kolkata</strong><div class="micro muted">2025 average 51.0</div></td><td class="num" data-label="Worst month">Dec · 120.0</td><td class="num" data-label="Best month">Aug · 20.3</td><td class="num" data-label="Worst ÷ best">5.9×</td></tr></tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Monthly average PM2.5 in µg/m³ from IQAir's World Air Quality Report 2025 (India monthly table), read 31 December 2026. A monthly average still hides single bad days — Diwali week and foggy January mornings sit well above their month's average.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>All twelve months</h2>
+<div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
+<thead><tr><th scope="col">City</th><th scope="col">Jan</th><th scope="col">Feb</th><th scope="col">Mar</th><th scope="col">Apr</th><th scope="col">May</th><th scope="col">Jun</th><th scope="col">Jul</th><th scope="col">Aug</th><th scope="col">Sep</th><th scope="col">Oct</th><th scope="col">Nov</th><th scope="col">Dec</th></tr></thead>
+<tbody><tr><td><strong>Delhi</strong><div class="micro muted">2025: 99.6</div></td><td class="num" data-label="Jan">174.9</td><td class="num" data-label="Feb">103.4</td><td class="num" data-label="Mar">71.6</td><td class="num" data-label="Apr">74.3</td><td class="num" data-label="May">65.6</td><td class="num" data-label="Jun">47.6</td><td class="num" data-label="Jul">28.0</td><td class="num" data-label="Aug">32.2</td><td class="num" data-label="Sep">34.6</td><td class="num" data-label="Oct">112.8</td><td class="num" data-label="Nov">228.4</td><td class="num" data-label="Dec">221.8</td></tr><tr><td><strong>Kolkata</strong><div class="micro muted">2025: 51.0</div></td><td class="num" data-label="Jan">79.9</td><td class="num" data-label="Feb">56.6</td><td class="num" data-label="Mar">44.9</td><td class="num" data-label="Apr">28.9</td><td class="num" data-label="May">25.9</td><td class="num" data-label="Jun">25.4</td><td class="num" data-label="Jul">21.0</td><td class="num" data-label="Aug">20.3</td><td class="num" data-label="Sep">25.6</td><td class="num" data-label="Oct">56.0</td><td class="num" data-label="Nov">107.5</td><td class="num" data-label="Dec">120.0</td></tr><tr><td><strong>Mumbai</strong><div class="micro muted">2025: 34.2</div></td><td class="num" data-label="Jan">59.7</td><td class="num" data-label="Feb">51.6</td><td class="num" data-label="Mar">39.4</td><td class="num" data-label="Apr">24.7</td><td class="num" data-label="May">18.8</td><td class="num" data-label="Jun">17.1</td><td class="num" data-label="Jul">15.6</td><td class="num" data-label="Aug">13.8</td><td class="num" data-label="Sep">16.2</td><td class="num" data-label="Oct">39.2</td><td class="num" data-label="Nov">59.2</td><td class="num" data-label="Dec">55.7</td></tr><tr><td><strong>Hyderabad</strong><div class="micro muted">2025: 33.3</div></td><td class="num" data-label="Jan">43.7</td><td class="num" data-label="Feb">38.8</td><td class="num" data-label="Mar">35.8</td><td class="num" data-label="Apr">32.6</td><td class="num" data-label="May">26.3</td><td class="num" data-label="Jun">24.9</td><td class="num" data-label="Jul">22.7</td><td class="num" data-label="Aug">25.6</td><td class="num" data-label="Sep">26.8</td><td class="num" data-label="Oct">33.4</td><td class="num" data-label="Nov">44.8</td><td class="num" data-label="Dec">45.0</td></tr><tr><td><strong>Chennai</strong><div class="micro muted">2025: 31.3</div></td><td class="num" data-label="Jan">51.2</td><td class="num" data-label="Feb">36.7</td><td class="num" data-label="Mar">23.3</td><td class="num" data-label="Apr">20.5</td><td class="num" data-label="May">24.1</td><td class="num" data-label="Jun">21.5</td><td class="num" data-label="Jul">18.4</td><td class="num" data-label="Aug">20.3</td><td class="num" data-label="Sep">22.1</td><td class="num" data-label="Oct">29.7</td><td class="num" data-label="Nov">44.5</td><td class="num" data-label="Dec">63.2</td></tr><tr><td><strong>Bengaluru</strong><div class="micro muted">2025: 27.5</div></td><td class="num" data-label="Jan">41.9</td><td class="num" data-label="Feb">36.8</td><td class="num" data-label="Mar">33.5</td><td class="num" data-label="Apr">27.4</td><td class="num" data-label="May">18.6</td><td class="num" data-label="Jun">20.4</td><td class="num" data-label="Jul">17.9</td><td class="num" data-label="Aug">17.3</td><td class="num" data-label="Sep">16.8</td><td class="num" data-label="Oct">20.9</td><td class="num" data-label="Nov">35.0</td><td class="num" data-label="Dec">43.8</td></tr></tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Monthly average PM2.5 (µg/m³), 2025. The WHO annual guideline is 5 µg/m³ — every month in every city here is above it, so “best month” means least bad, not clean. City annual averages: Delhi 99.6, Kolkata 51.0, Mumbai 34.2, Hyderabad 33.3, Chennai 31.3, Bengaluru 27.5.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">Delhi and Kolkata: a winter problem</h2>
+<p class="small" style="margin-top:12px">Both cities explode from October and peak in November–December. Delhi's November (228) is eight times its July (28); Kolkata's December (120) is nearly six times its August low (20.3). For these, a purifier is mainly a winter tool — which is why the <a href="winter-only-cost.html" style="text-decoration:underline">winter-only cost page</a> uses Delhi as its example. Filters work hardest exactly then, so plan a change after the season, not before it.</p></div>
+<div class="panel"><h2 class="eyebrow">The southern metros: a smaller, steadier problem</h2>
+<p class="small" style="margin-top:12px">Bengaluru, Chennai, Hyderabad and Mumbai still peak in winter (December–January), but the swing is two to three-and-a-half times, not eight. Their worst months (roughly 44–63) sit near Delhi's *average*, not its peak. That is why our city pages for these four usually say “usually not” — and still name the exceptions: a main-road flat, construction dust, or someone sensitive in the house. Read your city page: <a href="need/bengaluru.html" style="text-decoration:underline">Bengaluru</a> · <a href="need/mumbai.html" style="text-decoration:underline">Mumbai</a> · <a href="need/chennai.html" style="text-decoration:underline">Chennai</a> · <a href="need/hyderabad.html" style="text-decoration:underline">Hyderabad</a>.</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>What to do with this table</h2>
+<div class="grid-3" style="margin-top:18px">
+<div class="panel"><p class="eyebrow">Before the season</p><p class="small" style="margin-top:10px">In September or October, check your filter. Entering winter with a half-used filter means it dies mid-December, when you need it most.</p></div>
+<div class="panel"><p class="eyebrow">During the season</p><p class="small" style="margin-top:10px">Run longer hours in the worst months, shorter in the best. Filter life is spent in running hours — spend them when the air is worst.</p></div>
+<div class="panel"><p class="eyebrow">After the season</p><p class="small" style="margin-top:10px">Wash the pre-filter, store the machine dry if your city allows it, and note the filter's age. Our <a href="filter-life.html" style="text-decoration:underline">filter guide</a> shows the dated maths per model.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>Which month is worst for air pollution in India?</h3><p class="small muted" style="margin-top:10px">It depends on the city. Delhi peaks in November (228 µg/m³ monthly average in 2025) and Kolkata in December (120). The four southern metros here peak in December or January, at much lower levels.</p></div><div class="panel"><h3>Is a purifier useful in Bengaluru or Chennai at all?</h3><p class="small muted" style="margin-top:10px">Their 2025 annual averages (27.5 and 31.3 µg/m³) are still about 6 times the WHO annual guideline of 5, concentrated in winter months. Our city pages frame it honestly: usually not a household essential, but a reasonable targeted purchase for a bedroom on a busy road or a sensitive person.</p></div><div class="panel"><h3>Why do monthly averages matter more than the yearly average?</h3><p class="small muted" style="margin-top:10px">Because filters and electricity are spent in specific months. A city at 99.6 for the year but 228 in November means your filter loads fastest then — planning by month avoids replacing a filter in the middle of the worst weeks.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://www.iqair.com/world-most-polluted-cities" style="text-decoration:underline">IQAir World Air Quality Report 2025 — India monthly table</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/most-polluted-cities.html" style="text-decoration:underline">Our most-polluted-cities ranking (2025 annual averages)</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/cities/delhi.html" style="text-decoration:underline">Our Delhi city page</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

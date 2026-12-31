@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three numbers, three different things — AQI Tracker</title>
+<meta name="description" content="Your purifier display, the CPCB AQI app and a CO2 meter often disagree — because they measure different things in different places. A plain guide to reading all three without confusion.">
+<link rel="canonical" href="https://aqitracker.com/three-numbers.html">
+<meta property="og:title" content="Three numbers, three different things — AQI Tracker">
+<meta property="og:description" content="Your purifier display, the CPCB AQI app and a CO2 meter often disagree — because they measure different things in different places. A plain guide to reading all three without confusion.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/three-numbers.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Three numbers, three different things — AQI Tracker">
+<meta name="twitter:description" content="Your purifier display, the CPCB AQI app and a CO2 meter often disagree — because they measure different things in different places. A plain guide to reading all three without confusion.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Three numbers, three different things", "item": "https://aqitracker.com/three-numbers.html"}]}, {"@type": "Article", "headline": "Three numbers, three different things", "description": "Your purifier display, the CPCB AQI app and a CO2 meter often disagree — because they measure different things in different places. A plain guide to reading all three without confusion.", "url": "https://aqitracker.com/three-numbers.html", "inLanguage": "en-IN", "datePublished": "2027-01-11", "dateModified": "2027-01-11", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does my purifier show green when the AQI app says poor?", "acceptedAnswer": {"@type": "Answer", "text": "They measure different places. The purifier reads particles near itself, just after its filter, indoors. The app's AQI comes from outdoor government monitors. Clean indoors with poor air outside is exactly what a working purifier should produce."}}, {"@type": "Question", "name": "Is eCO2 the same as a CO2 reading?", "acceptedAnswer": {"@type": "Answer", "text": "No. eCO2 is an estimate derived from other gas sensors, often VOCs. A direct CO2 (NDIR) meter measures carbon dioxide itself. eCO2 can miss the overnight CO2 climb from breathing entirely."}}, {"@type": "Question", "name": "Which number should I act on?", "acceptedAnswer": {"@type": "Answer", "text": "Act on the one that matches your question: the app for whether to open windows, the purifier display (after giving the room time, away from its outlet) for whether the room is clean, and a real CO2 meter for stuffiness."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">Three numbers, three different things</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">Why your purifier, your phone app and your headache disagree.</h1>
+<p class="lede" style="margin-top:22px">The purifier says “good”. The phone app says “poor”. You feel stuffy anyway. Nobody is lying — they are measuring three different things, in three different places. Once you know which is which, the disagreements stop being confusing.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-11">Published 11 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<div class="table-wrap table-plain"><table class="cards-sm">
+<thead><tr><th scope="col">Number</th><th scope="col">What it actually measures</th><th scope="col">Where</th></tr></thead>
+<tbody>
+<tr><td><strong>Purifier display</strong><div class="micro muted">PM2.5 in µg/m³, often shown as a colour</div></td><td class="small" data-label="Measures">Fine particles near the machine's own sensor — downstream of its filter</td><td class="small" data-label="Where">At the machine, breathing air it has just cleaned</td></tr>
+<tr><td><strong>CPCB AQI (your app)</strong><div class="micro muted">An index from 0 to 500</div></td><td class="small" data-label="Measures">Outdoor pollution at government monitors, combined from several pollutants including PM2.5</td><td class="small" data-label="Where">Outdoors, at the nearest monitoring station</td></tr>
+<tr><td><strong>CO₂ meter</strong><div class="micro muted">Parts per million (ppm)</div></td><td class="small" data-label="Measures">Carbon dioxide from breathing — a gauge of stale air</td><td class="small" data-label="Where">In the room, with the people</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Summarised from GadgetsNow's December 2026 explainer on purifier displays vs CO₂, and CPCB's National AQI method as used on our <a href="aqi-check.html" style="text-decoration:underline">AQI check page</a>. Read 31 December 2026.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">Why the purifier display flatters itself</h2>
+<p class="small" style="margin-top:12px">The sensor usually sits at the inlet or outlet of the machine itself. Air leaving the machine has just passed through a HEPA filter, so of course it reads clean near the outlet. That reading tells you the filter is working — it does not tell you the far corner of the room is equally clean.</p>
+<p class="small muted" style="margin-top:12px">Give a room 30–60 minutes with doors shut before judging the result, keep the machine away from walls and curtains as the manual says, and wipe the sensor window with a dry cloth when you wash the pre-filter. Dust on the sensor is a common reason displays wander.</p></div>
+<div class="panel"><h2 class="eyebrow">The CO₂ trap: real vs estimated</h2>
+<p class="small" style="margin-top:12px">A real CO₂ meter uses an infrared (NDIR) sensor and measures the gas directly. Many cheaper gadgets show “eCO₂” — an <em>estimate</em> worked out from other gas signals such as VOCs (solvent and cleaning smells). eCO₂ can stay flat all night while real CO₂ climbs from breathing, because nobody sprayed anything.</p>
+<p class="small muted" style="margin-top:12px">If a display just says CO₂ or eCO₂ with no sensor type named, treat it as a hint, not a reading. And remember from our <a href="bedroom-co2.html" style="text-decoration:underline">bedroom guide</a>: no particle purifier lowers CO₂ at all — only fresh air does.</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Reading all three together</h2>
+<div class="grid-3" style="margin-top:18px">
+<div class="panel"><p class="eyebrow">App poor, purifier good</p><p class="small" style="margin-top:10px">Normal and good news: dirty air outside, cleaned air inside. Keep windows shut.</p></div>
+<div class="panel"><p class="eyebrow">Both poor</p><p class="small" style="margin-top:10px">The room is not holding clean air: check for an open window, a choked filter, or a machine too small for the room (see the <a href="room-size.html" style="text-decoration:underline">calculator</a>).</p></div>
+<div class="panel"><p class="eyebrow">Purifier good, room stuffy</p><p class="small" style="margin-top:10px">Particles are handled; air is stale. Ventilate briefly (our bedroom guide shows how), then close up and clean again.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>Why does my purifier show green when the AQI app says poor?</h3><p class="small muted" style="margin-top:10px">They measure different places. The purifier reads particles near itself, just after its filter, indoors. The app's AQI comes from outdoor government monitors. Clean indoors with poor air outside is exactly what a working purifier should produce.</p></div><div class="panel"><h3>Is eCO2 the same as a CO2 reading?</h3><p class="small muted" style="margin-top:10px">No. eCO2 is an estimate derived from other gas sensors, often VOCs. A direct CO2 (NDIR) meter measures carbon dioxide itself. eCO2 can miss the overnight CO2 climb from breathing entirely.</p></div><div class="panel"><h3>Which number should I act on?</h3><p class="small muted" style="margin-top:10px">Act on the one that matches your question: the app for whether to open windows, the purifier display (after giving the room time, away from its outlet) for whether the room is clean, and a real CO2 meter for stuffiness.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://gadgetsnow.indiatimes.com/tech-news/why-your-air-purifier-can-turn-green-while-co-rises/articleshow/136443418.cms" style="text-decoration:underline">GadgetsNow — why your purifier turns green while CO2 rises (Dec 2026)</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/aqi-check.html" style="text-decoration:underline">Our AQI check page — CPCB bands and yearly vs daily readings</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/bedroom-co2.html" style="text-decoration:underline">Our bedroom CO2 guide</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

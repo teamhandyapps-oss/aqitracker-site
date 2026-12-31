@@ -1,0 +1,36 @@
+name: Publish next article
+
+# One scheduled article goes live per day at 03:30 UTC (09:00 IST).
+# Drafts live in scheduled/<YYYY-MM-DD>-<slug>.html.txt — see
+# scripts/publish_next.py. Disable this workflow in the Actions tab
+# to pause daily publishing, or delete drafts from scheduled/.
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Publish next scheduled article
+        run: python3 scripts/publish_next.py
+      - name: Commit and push if something published
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing published today."
+          else
+            git commit -m "Publish next article"
+            git push
+          fi

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diwali night: how long to clear your room — AQI Tracker</title>
+<meta name="description" content="Delhi PM2.5 jumped to about 603 around midnight on Diwali 2024 and fell by noon next day. What happens hour by hour, and how long a purifier takes to bring one sealed room back down.">
+<link rel="canonical" href="https://aqitracker.com/diwali-night.html">
+<meta property="og:title" content="Diwali night: how long to clear your room — AQI Tracker">
+<meta property="og:description" content="Delhi PM2.5 jumped to about 603 around midnight on Diwali 2024 and fell by noon next day. What happens hour by hour, and how long a purifier takes to bring one sealed room back down.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/diwali-night.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Diwali night: how long to clear your room — AQI Tracker">
+<meta name="twitter:description" content="Delhi PM2.5 jumped to about 603 around midnight on Diwali 2024 and fell by noon next day. What happens hour by hour, and how long a purifier takes to bring one sealed room back down.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Diwali night: how long to clear your room", "item": "https://aqitracker.com/diwali-night.html"}]}, {"@type": "Article", "headline": "Diwali night: how long to clear your room", "description": "Delhi PM2.5 jumped to about 603 around midnight on Diwali 2024 and fell by noon next day. What happens hour by hour, and how long a purifier takes to bring one sealed room back down.", "url": "https://aqitracker.com/diwali-night.html", "inLanguage": "en-IN", "datePublished": "2027-01-07", "dateModified": "2027-01-07", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When is air worst on Diwali night?", "acceptedAnswer": {"@type": "Answer", "text": "In Delhi studies, levels stay near daytime levels until about 6 pm, then climb sharply, peaking around midnight. On Diwali 2024 monitors averaged about 603 µg/m³ around midnight, falling to about 97 by noon the next day."}}, {"@type": "Question", "name": "How long should I run a purifier after Diwali smoke?", "acceptedAnswer": {"@type": "Answer", "text": "Once windows are shut and no new smoke is entering, a correctly sized purifier removes about 90% of particles in roughly 9–24 minutes in our 14 m² bedroom example, depending on CADR. In a real, leaky room, allow two to three times that — and keep it running while outside is still bad."}}, {"@type": "Question", "name": "Should I open windows the morning after Diwali?", "acceptedAnswer": {"@type": "Answer", "text": "Not at dawn by habit. Wait until the outdoor reading has actually fallen (it took until about noon after Diwali 2024), air briefly, then close up and run the purifier to clean what came in."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">Diwali night: how long to clear your room</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">What happens to the air on Diwali night — and after.</h1>
+<p class="lede" style="margin-top:22px">On Diwali, Delhi's air does not slowly worsen. It jumps within hours, peaks around midnight, and — if the wind helps — can fall sharply by the next noon. Here is that timeline in plain words, and how long a purifier needs to clean one closed room afterwards.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-07">Published 7 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>The night, hour by hour (Delhi, Diwali 2024)</h2>
+<div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
+<thead><tr><th scope="col">When</th><th scope="col">What the monitors showed</th></tr></thead>
+<tbody>
+<tr><td><strong>Afternoon</strong></td><td class="small" data-label="Reading">PM2.5 in the “poor” band — already bad, before any crackers</td></tr>
+<tr><td><strong>After 6 pm</strong></td><td class="small" data-label="Reading">Levels start climbing fast. In a five-year hourly study, Delhi PM2.5 roughly doubled within five hours of the evening</td></tr>
+<tr><td><strong>Around midnight</strong></td><td class="small" data-label="Reading">City monitoring averaged about 603 µg/m³ — ten times India's 24-hour limit of 60. One station (Nehru Nagar) touched about 994</td></tr>
+<tr><td><strong>8 pm to 8 am</strong></td><td class="small" data-label="Reading">12-hour night average about 386 µg/m³ — more than double the previous seven nights</td></tr>
+<tr><td><strong>Next day, noon</strong></td><td class="small" data-label="Reading">Back down to about 97 µg/m³ that year, helped by wind and warmer daytime air mixing</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Centre for Science and Environment analysis of CPCB monitors for Diwali 2024 (31 October), via InAir's Diwali checklist; five-year hourly pattern from a peer-reviewed Delhi study summarised there. Read 31 December 2026. Other years and cities differ — check your nearest CPCB station on the night itself.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>How long does your room take to clear?</h2>
+<p class="small muted" style="margin-top:12px">Once the windows are shut and no new smoke is entering, a purifier cleans a sealed room by repeated passes through its filter. Our <a href="clear-time.html" style="text-decoration:underline">clear-time calculator</a> does this with CADR and room volume. For a 14 m² bedroom (39.2 m³ of air), the makers' published CADR values give:</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th scope="col">Purifier (CADR)</th><th scope="col">To remove 90% of particles*</th></tr></thead>
+<tbody>
+<tr><td>Philips AC4221 (600 m³/h)</td><td class="num" data-label="Time to 90%">about 9 minutes</td></tr>
+<tr><td>Xiaomi 4 Lite (360 m³/h)</td><td class="num" data-label="Time to 90%">about 15 minutes</td></tr>
+<tr><td>Philips AC1711 (300 m³/h)</td><td class="num" data-label="Time to 90%">about 18 minutes</td></tr>
+<tr><td>Xiaomi 4 Compact (230 m³/h)</td><td class="num" data-label="Time to 90%">about 24 minutes</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">*Sealed room, well mixed, nothing emitting. Real rooms have dead corners and leaky windows, so treat these as best-case times and add margin. While crackers are still bursting outside and smoke seeps in, no room purifier can hold a room at clean levels — the job then is to shut the room and ride out the peak.</p>
+<div class="grid-3" style="margin-top:24px">
+<div class="panel"><p class="eyebrow">6 pm to 8 am</p><p class="small" style="margin-top:10px">Windows and doors shut. Purifier on high in the room where you sit and sleep. Cook with lids, skip frying and incense indoors.</p></div>
+<div class="panel"><p class="eyebrow">Morning after</p><p class="small" style="margin-top:10px">Do not air out at dawn out of habit. Wait until the outside reading has actually fallen — that Diwali it took until about noon.</p></div>
+<div class="panel"><p class="eyebrow">After the night</p><p class="small" style="margin-top:10px">Expect your filter to have worked hard. Note the date and hours; heavy smoke weeks are when filters meet their makers' test assumptions least.</p></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This page explains outdoor episode timing and sealed-room cleaning maths. It is not health advice. On severe days, follow official advisories, keep the clean room shut, and do not rely on a purifier to make an outdoor-level spike safe indoors while smoke keeps entering. We update this page each October; figures above are the Diwali 2024 episode as analysed by CSE.</div></div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>When is air worst on Diwali night?</h3><p class="small muted" style="margin-top:10px">In Delhi studies, levels stay near daytime levels until about 6 pm, then climb sharply, peaking around midnight. On Diwali 2024 monitors averaged about 603 µg/m³ around midnight, falling to about 97 by noon the next day.</p></div><div class="panel"><h3>How long should I run a purifier after Diwali smoke?</h3><p class="small muted" style="margin-top:10px">Once windows are shut and no new smoke is entering, a correctly sized purifier removes about 90% of particles in roughly 9–24 minutes in our 14 m² bedroom example, depending on CADR. In a real, leaky room, allow two to three times that — and keep it running while outside is still bad.</p></div><div class="panel"><h3>Should I open windows the morning after Diwali?</h3><p class="small muted" style="margin-top:10px">Not at dawn by habit. Wait until the outdoor reading has actually fallen (it took until about noon after Diwali 2024), air briefly, then close up and run the purifier to clean what came in.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://www.in-air.in/blog/diwali-smog-home-checklist/" style="text-decoration:underline">InAir — Diwali smog checklist (CSE Diwali 2024 analysis and hourly study)</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/clear-time.html" style="text-decoration:underline">Our clear-time calculator</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/aqi-check.html" style="text-decoration:underline">Our AQI check page — daily bands vs yearly averages</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

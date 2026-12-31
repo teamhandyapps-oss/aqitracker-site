@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>True HEPA, H13 and ioniser, decoded — AQI Tracker</title>
+<meta name="description" content="HEPA-type, true HEPA, H13, ioniser, UV: what the words on an Indian purifier box actually promise, what they do not, and how to check the eight models in our table.">
+<link rel="canonical" href="https://aqitracker.com/hepa-labels-decoded.html">
+<meta property="og:title" content="True HEPA, H13 and ioniser, decoded — AQI Tracker">
+<meta property="og:description" content="HEPA-type, true HEPA, H13, ioniser, UV: what the words on an Indian purifier box actually promise, what they do not, and how to check the eight models in our table.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/hepa-labels-decoded.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="True HEPA, H13 and ioniser, decoded — AQI Tracker">
+<meta name="twitter:description" content="HEPA-type, true HEPA, H13, ioniser, UV: what the words on an Indian purifier box actually promise, what they do not, and how to check the eight models in our table.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "True HEPA, H13 and ioniser, decoded", "item": "https://aqitracker.com/hepa-labels-decoded.html"}]}, {"@type": "Article", "headline": "True HEPA, H13 and ioniser, decoded", "description": "HEPA-type, true HEPA, H13, ioniser, UV: what the words on an Indian purifier box actually promise, what they do not, and how to check the eight models in our table.", "url": "https://aqitracker.com/hepa-labels-decoded.html", "inLanguage": "en-IN", "datePublished": "2027-01-04", "dateModified": "2027-01-04", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is 'true HEPA' a real certification?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a marketing phrase. A true claim is backed by a tested grade such as H13 under ISO 29463 (99.95% at the most penetrating particle size). If a box says only 'true HEPA' with no grade, ask for the H-number."}}, {"@type": "Question", "name": "Should I switch off my purifier's ioniser?", "acceptedAnswer": {"@type": "Answer", "text": "In most cases leaving it off costs you nothing: the HEPA stage does the particle work, an ioniser mainly moves particles onto surfaces, and some ionisers can produce ozone. Check your manual for how to disable it and whether the maker certifies ozone output."}}, {"@type": "Question", "name": "Can I wash a HEPA filter to make it last longer?", "acceptedAnswer": {"@type": "Answer", "text": "No. Washing damages HEPA fibres and can leave damp media that grows mould. Wash only the pre-filter mesh (typically monthly), and replace the HEPA and carbon stages as the maker directs."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">True HEPA, H13 and ioniser, decoded</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">Words on the box, decoded in plain words.</h1>
+<p class="lede" style="margin-top:22px">“True HEPA”, “HEPA-type”, “H13”, “ioniser”, “UV-C”, “PlasmaCluster”. Boxes use these words to sound medical. Some are real standards, some are marketing, and one group can actually make indoor air worse. Here is each word, translated.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-04">Published 4 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>HEPA: a test result, not a material</h2>
+<p class="small muted" style="margin-top:12px">A genuine HEPA filter must catch at least 99.95% of the hardest-to-catch particle size under the international ISO 29463 scale — that grade is called <strong>H13</strong>. H14 is stricter (99.995%). In the older American definition, HEPA means 99.97% at 0.3 micrometres. These percentages look close, but they are measured differently; H13's number is lower because its test is harder.</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th scope="col">Label you will see</th><th scope="col">What it promises</th><th scope="col">Plain verdict</th></tr></thead>
+<tbody>
+<tr><td><strong>H13 or H14</strong></td><td class="small" data-label="Promise">Tested efficiency grade (99.95% / 99.995% at the hardest particle size), filter individually tested</td><td class="small" data-label="Verdict">A real standard. Ask for the grade on the filter, not just the box.</td></tr>
+<tr><td><strong>True HEPA</strong></td><td class="small" data-label="Promise">Maker says it meets a HEPA bar</td><td class="small" data-label="Verdict">Marketing phrase, not a certificate. Believable only if an H-grade is also printed.</td></tr>
+<tr><td><strong>HEPA-type / HEPA-like / HEPA-style</strong></td><td class="small" data-label="Promise">No standard at all</td><td class="small" data-label="Verdict">Treat as “not tested as HEPA”. Often 85–95% class. The qualifier is the tell.</td></tr>
+<tr><td><strong>99% HEPA</strong></td><td class="small" data-label="Promise">A percentage without a test name</td><td class="small" data-label="Verdict">99% passes ten times more particles than 99.95%. Ask which test, on which machine.</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Grades from ISO 29463 / EN 1822 as summarised by IQAir's ratings guide (read 31 December 2026). A filter grade alone still does not guarantee the finished machine is leak-tight — air sneaks around a badly fitted filter. That is why CADR, measured on the whole machine, matters more than the filter label.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">Ioniser, plasma and UV: separate features</h2>
+<p class="small" style="margin-top:12px">Some machines add an <strong>ioniser</strong> (Sharp in our table lists Plasmacluster ion generation). Ions charge particles so they stick to nearby surfaces instead of floating — including walls, furniture, and unfortunately the surfaces inside airways. Ionisers can also produce ozone, a gas that irritates lungs. IQAir's plain verdict is: do not buy a purifier *for* its ioniser.</p>
+<p class="small muted" style="margin-top:12px"><strong>UV-C</strong> light is sold as killing germs on the filter. HEPA already traps the particles carrying them; UV's added effect in a home machine is limited and model-dependent. Neither feature replaces filtration. If a machine has a switch to turn its ioniser off, check the manual — many owners leave it off and lose nothing.</p></div>
+<div class="panel"><h2 class="eyebrow">The three filter stages, in plain words</h2>
+<ul class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px"><strong>Pre-filter</strong> (mesh): catches hair and coarse dust. Washable on most machines — rinse it monthly.</li>
+<li style="margin-bottom:8px"><strong>HEPA</strong>: catches fine particles including PM2.5. <em>Not</em> washable — washing crushes its fibres. Replace it.</li>
+<li style="margin-bottom:8px"><strong>Activated carbon</strong>: absorbs some smells and gases. It does not catch PM2.5, and it quietly saturates — smells return even though airflow feels normal.</li>
+</ul>
+<p class="small muted" style="margin-top:12px">Philips' own support page puts it plainly: its HEPA and carbon filters are “not washable nor vacuum cleanable” and must be replaced; only the pre-filter is washed. Our <a href="filter-life.html" style="text-decoration:underline">filter-change guide</a> lists what each maker in our table actually states.</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Your 30-second box check</h2>
+<div class="grid-3" style="margin-top:18px">
+<div class="panel"><p class="eyebrow">1 · Grade</p><p class="small" style="margin-top:10px">Is an H-number (H13/H14) printed for the filter itself — not just the word HEPA?</p></div>
+<div class="panel"><p class="eyebrow">2 · Whole machine</p><p class="small" style="margin-top:10px">Is CADR published? That tests the machine, leaks included. No CADR, no comparison.</p></div>
+<div class="panel"><p class="eyebrow">3 · Extras</p><p class="small" style="margin-top:10px">Ioniser or UV listed? Treat them as optional extras, never as the reason to pay more.</p></div>
+</div>
+<p class="note" style="margin-top:24px">Then do the money check: size the machine with the <a href="room-size.html" style="text-decoration:underline">room size calculator</a> and price its filter on the <a href="filter-cost.html" style="text-decoration:underline">filter page</a>. Labels describe parts; those two pages describe what you will actually pay.</p>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>Is 'true HEPA' a real certification?</h3><p class="small muted" style="margin-top:10px">No. It is a marketing phrase. A true claim is backed by a tested grade such as H13 under ISO 29463 (99.95% at the most penetrating particle size). If a box says only 'true HEPA' with no grade, ask for the H-number.</p></div><div class="panel"><h3>Should I switch off my purifier's ioniser?</h3><p class="small muted" style="margin-top:10px">In most cases leaving it off costs you nothing: the HEPA stage does the particle work, an ioniser mainly moves particles onto surfaces, and some ionisers can produce ozone. Check your manual for how to disable it and whether the maker certifies ozone output.</p></div><div class="panel"><h3>Can I wash a HEPA filter to make it last longer?</h3><p class="small muted" style="margin-top:10px">No. Washing damages HEPA fibres and can leave damp media that grows mould. Wash only the pre-filter mesh (typically monthly), and replace the HEPA and carbon stages as the maker directs.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://www.iqair.com/in-en/newsroom/air-purifier-ratings" style="text-decoration:underline">IQAir — Which air filter rating should you trust?</a></li><li style="margin-bottom:6px"><a href="https://www.philips.co.in/c-f/XC000012496/how-and-when-should-i-clean-replace-my-air-purifier-s-filters-and-sensor" style="text-decoration:underline">Philips India support — how and when to clean/replace filters</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/filter-life.html" style="text-decoration:underline">Our filter-life guide for the eight models in our table</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

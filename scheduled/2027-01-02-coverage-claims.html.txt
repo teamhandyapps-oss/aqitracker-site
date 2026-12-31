@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why the room size on the box can mislead you — AQI Tracker</title>
+<meta name="description" content="The same purifier is sold as covering 43 m², 86 m² and 173 m². Room-size claims hide one assumption: air changes per hour. Here is how to reverse-engineer any claim in one step.">
+<link rel="canonical" href="https://aqitracker.com/coverage-claims.html">
+<meta property="og:title" content="Why the room size on the box can mislead you — AQI Tracker">
+<meta property="og:description" content="The same purifier is sold as covering 43 m², 86 m² and 173 m². Room-size claims hide one assumption: air changes per hour. Here is how to reverse-engineer any claim in one step.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/coverage-claims.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why the room size on the box can mislead you — AQI Tracker">
+<meta name="twitter:description" content="The same purifier is sold as covering 43 m², 86 m² and 173 m². Room-size claims hide one assumption: air changes per hour. Here is how to reverse-engineer any claim in one step.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Why the room size on the box can mislead you", "item": "https://aqitracker.com/coverage-claims.html"}]}, {"@type": "Article", "headline": "Why the room size on the box can mislead you", "description": "The same purifier is sold as covering 43 m², 86 m² and 173 m². Room-size claims hide one assumption: air changes per hour. Here is how to reverse-engineer any claim in one step.", "url": "https://aqitracker.com/coverage-claims.html", "inLanguage": "en-IN", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What air changes per hour should I aim for?", "acceptedAnswer": {"@type": "Answer", "text": "For a bedroom, 5 changes an hour is the common sizing target; 4 suits cleaner air and daytime use, and 6 suits smoky or dusty conditions. Our calculator lets you try all three. The key point: whatever number you choose, choose it on purpose."}}, {"@type": "Question", "name": "Why do brands quote different room sizes for the same CADR?", "acceptedAnswer": {"@type": "Answer", "text": "Because room size is calculated from CADR by assuming an air-change rate and a ceiling height. Pick a low air-change rate and the same machine “covers” a much larger room. The claim is arithmetic, not a measurement of your room."}}, {"@type": "Question", "name": "Which number should I trust — CADR or room size?", "acceptedAnswer": {"@type": "Answer", "text": "CADR. It is a measured clean-air output (at top speed, with a new filter). Room size is derived from it with hidden assumptions. Compare CADR first, then check the machine clears your room at the air-change rate you want."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">Why the room size on the box can mislead you</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">“Covers 780 sq ft” — on what assumption?</h1>
+<p class="lede" style="margin-top:22px">Every purifier box promises a room size. Almost none tells you the most important thing about that promise: how thoroughly it expects to clean that room. One machine in our own table is quoted for three different room sizes — and all three statements are “true”. Here is how to see through the number in one step.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-02">Published 2 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>The hidden assumption: air changes per hour</h2>
+<p class="small muted" style="margin-top:12px">When a purifier cleans a room, it repeatedly pulls room air through its filter. How many times per hour it could clean the room's entire air volume is called <strong>air changes per hour</strong> (ACH). Clean fast (lots of changes), and a small room is plenty. Clean slowly (few changes), and the same machine “covers” a hall.</p>
+<p class="small muted" style="margin-top:12px">The box chooses the assumption. You are almost never told it. Our own table proves the point. Coway rates its AirMega 250 (CADR 261 m³/h) for 43 m² at 4 air changes an hour, 86 m² at 2 changes, and 173 m² at 1 change. Same machine. Same filter. The room “covered” quadruples only because the cleaning standard drops four times.</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th scope="col">Purifier</th><th scope="col">CADR</th><th scope="col">Maker's stated room</th><th scope="col">Implied air changes*</th></tr></thead>
+<tbody>
+<tr><td>Xiaomi 4 Compact</td><td class="num" data-label="CADR">230 m³/h</td><td class="num" data-label="Maker room">37 m² (400 sq ft)</td><td class="num" data-label="Implied ACH">about 2.2</td></tr>
+<tr><td>Xiaomi 4 Lite</td><td class="num" data-label="CADR">360 m³/h</td><td class="num" data-label="Maker room">25–43 m²</td><td class="num" data-label="Implied ACH">about 3.0 at 43 m²</td></tr>
+<tr><td>Coway AirMega 100</td><td class="num" data-label="CADR">240 m³/h</td><td class="num" data-label="Maker room">25 m² (270 sq ft)</td><td class="num" data-label="Implied ACH">about 3.4</td></tr>
+<tr><td>Philips AC1711</td><td class="num" data-label="CADR">300 m³/h</td><td class="num" data-label="Maker room">36 m²</td><td class="num" data-label="Implied ACH">about 3.0</td></tr>
+<tr><td>Coway AirMega 150</td><td class="num" data-label="CADR">303 m³/h</td><td class="num" data-label="Maker room">33 m² (355 sq ft)</td><td class="num" data-label="Implied ACH">about 3.3</td></tr>
+<tr><td>Philips AC4221</td><td class="num" data-label="CADR">600 m³/h</td><td class="num" data-label="Maker room">72 m² (780 sq ft)</td><td class="num" data-label="Implied ACH">about 3.0</td></tr>
+<tr><td>Sharp FX-J80M-H</td><td class="num" data-label="CADR">480 m³/h</td><td class="num" data-label="Maker room">63 m² (680 sq ft)</td><td class="num" data-label="Implied ACH">about 2.7</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">*Our arithmetic: CADR ÷ (stated area × 2.8 m ceiling). Makers use different ceilings and methods, so treat these as unpacking the claim, not lab results. Room claims and CADR read from maker/retailer pages, 27–29 December 2026.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">Three standards, three answers</h2>
+<p class="small" style="margin-top:12px">Even honest standards disagree. For the same 150 sq ft bedroom, the minimum CADR suggested is about 110 m³/h under India's IS 17531 formula (3.2 air changes), about 165 m³/h under the American AHAM rule (4.8 changes), and about 255 m³/h for bad-air days (7.5 changes).</p>
+<p class="small muted" style="margin-top:12px">None of these is “wrong” — they assume different amounts of dirty air leaking in. But a polluted Delhi winter is not ordinary air. If you buy to the softest number, plan to run the machine at full speed, loudly, all winter.</p></div>
+<div class="panel"><h2 class="eyebrow">The one-step check</h2>
+<p class="small" style="margin-top:12px">Take any box claim and work backwards:</p>
+<p class="small muted" style="margin-top:10px"><strong>Air changes = CADR ÷ (room area × ceiling height)</strong></p>
+<p class="small muted" style="margin-top:10px">Example: a purifier with 360 m³/h CADR claiming 43 m² × 2.8 m ≈ 120 m³ of room: 360 ÷ 120 = 3 changes an hour — a reasonable bedroom cleaning rate. If your sum comes out near 1, the claim is for a room the machine would only gently touch.</p>
+<p class="small muted" style="margin-top:10px">Or skip the arithmetic: our <a href="room-size.html" style="text-decoration:underline">room size calculator</a> asks for your room in square feet and works out the CADR you need at 4, 5 or 6 changes.</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">Coverage claims are calculated by makers from CADR using assumptions they rarely print. CADR itself is measured at top fan speed with a new filter. Use the maker's room figure as a starting hint, never as the decision. Sources and per-figure links are on our <a href="data.html" style="text-decoration:underline">data page</a>.</div></div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>What air changes per hour should I aim for?</h3><p class="small muted" style="margin-top:10px">For a bedroom, 5 changes an hour is the common sizing target; 4 suits cleaner air and daytime use, and 6 suits smoky or dusty conditions. Our calculator lets you try all three. The key point: whatever number you choose, choose it on purpose.</p></div><div class="panel"><h3>Why do brands quote different room sizes for the same CADR?</h3><p class="small muted" style="margin-top:10px">Because room size is calculated from CADR by assuming an air-change rate and a ceiling height. Pick a low air-change rate and the same machine “covers” a much larger room. The claim is arithmetic, not a measurement of your room.</p></div><div class="panel"><h3>Which number should I trust — CADR or room size?</h3><p class="small muted" style="margin-top:10px">CADR. It is a measured clean-air output (at top speed, with a new filter). Room size is derived from it with hidden assumptions. Compare CADR first, then check the machine clears your room at the air-change rate you want.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://aqitracker.com/room-size.html" style="text-decoration:underline">Our room size calculator (sq ft first)</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/budget-air-purifiers.html" style="text-decoration:underline">Model coverage claims and CADR — sourced table</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/data.html" style="text-decoration:underline">Sources and method</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bought for four winter months, or all year? — AQI Tracker</title>
+<meta name="description" content="Run a purifier only Nov-Feb and two things change: the electricity bill shrinks and you may buy zero filters in five years. Winter-only vs all-year cost, worked out per model.">
+<link rel="canonical" href="https://aqitracker.com/winter-only-cost.html">
+<meta property="og:title" content="Bought for four winter months, or all year? — AQI Tracker">
+<meta property="og:description" content="Run a purifier only Nov-Feb and two things change: the electricity bill shrinks and you may buy zero filters in five years. Winter-only vs all-year cost, worked out per model.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/winter-only-cost.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bought for four winter months, or all year? — AQI Tracker">
+<meta name="twitter:description" content="Run a purifier only Nov-Feb and two things change: the electricity bill shrinks and you may buy zero filters in five years. Winter-only vs all-year cost, worked out per model.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Bought for four winter months, or all year?", "item": "https://aqitracker.com/winter-only-cost.html"}]}, {"@type": "Article", "headline": "Bought for four winter months, or all year?", "description": "Run a purifier only Nov-Feb and two things change: the electricity bill shrinks and you may buy zero filters in five years. Winter-only vs all-year cost, worked out per model.", "url": "https://aqitracker.com/winter-only-cost.html", "inLanguage": "en-IN", "datePublished": "2027-01-05", "dateModified": "2027-01-05", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many days is winter for purifier use?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your city. In Delhi the worst months are November–February, which is why this page uses 120 days as a simple example. Coastal cities have a flatter year. Use your city's monthly averages (see our seasonal guide) and pick your own season length."}}, {"@type": "Question", "name": "Does storing a purifier damage the filter?", "acceptedAnswer": {"@type": "Answer", "text": "Stored dry and clean, no. Humidity and dust are the risks: wash the pre-filter, let everything dry fully, and cover the machine. But note that a filter rated 'up to 1 year' in calendar time may age in storage anyway — check the maker's wording."}}, {"@type": "Question", "name": "What is the biggest saving from winter-only running?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the filter you never buy. Electricity savings are real but smaller: in our Coway example, ₹4,892 of the ₹6,568 five-year saving is one avoided filter."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">Bought for four winter months, or all year?</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">The same purifier, costed two ways: winter only, or all year.</h1>
+<p class="lede" style="margin-top:22px">Most Indian homes do not need a purifier twelve months a year. In Delhi, the bad air is concentrated in a few winter months; the monsoon months are far cleaner. If you run the machine only for a four-month winter, the money maths changes completely — especially filters. Here it is, worked out honestly for example models.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-05">Published 5 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>Our simple example</h2>
+<p class="small muted" style="margin-top:12px">We use Delhi rates (₹4.50 a unit from our tariff table) and two ways of running a machine 8 hours a day: <strong>all year</strong> (365 days) and <strong>winter only</strong> (120 days, roughly November to February). Your city’s bad months differ — the method is what matters. Change the days in the <a href="running-cost.html" style="text-decoration:underline">calculator</a> with your own hours.</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th scope="col">Coway AirMega 150 — 5 years</th><th scope="col">All year</th><th scope="col">Winter only (120 days/yr)</th></tr></thead>
+<tbody>
+<tr><td>Machine</td><td class="num" data-label="All year">₹17,999</td><td class="num" data-label="Winter only">₹17,999</td></tr>
+<tr><td>Electricity (38 W, Delhi rate)</td><td class="num" data-label="All year">₹2,497</td><td class="num" data-label="Winter only">₹821</td></tr>
+<tr><td>Running hours in 5 years</td><td class="num" data-label="All year">14,600 hours</td><td class="num" data-label="Winter only">4,800 hours</td></tr>
+<tr><td>Replacement filters bought</td><td class="num" data-label="All year">1 × ₹4,892</td><td class="num" data-label="Winter only">0 — first filter lasts</td></tr>
+<tr><td><strong>Five-year total</strong></td><td class="num" data-label="All year"><strong>₹25,388</strong></td><td class="num" data-label="Winter only"><strong>₹18,820</strong></td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Coway rates this filter at 8,500 hours. All-year running uses 14,600 hours in five years, so one replacement is needed. Winter-only running uses 4,800 hours, so the filter in the box is still going at year five. Filter price ₹4,892 is a retailer's (Mahajan Electronics); see the <a href="data.html" style="text-decoration:underline">sources page</a>.</p>
+<p class="small" style="margin-top:16px"><strong>In one line:</strong> winter-only running saves ₹6,568 over five years on this machine — ₹1,676 of it electricity, and ₹4,892 of it a filter you never have to buy.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">It depends on hours, too</h2>
+<p class="small" style="margin-top:12px">Winter-only is not magic if you run the machine around the clock. At 16 hours a day for 120 winter days, the same Coway burns 9,600 hours in five winters — past its 8,500-hour filter, so one replacement comes back, and the five-year total rises to about ₹24,533.</p>
+<p class="small muted" style="margin-top:12px">The Philips AC4221 (9,000-hour filter) tells the same story: about ₹36,042 all-year vs about ₹27,665 winter-only at 8 hours a day, because the first filter again outlasts five winters. The rule is boring but powerful: <strong>count hours, not months.</strong> A filter rated in hours lasts exactly as many running hours in January fog as in July rain.</p></div>
+<div class="panel"><h2 class="eyebrow">So should you store it in summer?</h2>
+<p class="small" style="margin-top:12px">Storing the machine in clean months saves power and filter life. Three cautions from makers' manuals:</p>
+<ul class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px">Keep it dry and covered; humidity is the enemy in storage.</li>
+<li style="margin-bottom:8px">Wash the pre-filter before storing, and again before the season starts.</li>
+<li style="margin-bottom:8px">Indoor sources (cooking, dust, a smoker in the house) exist all year — “winter-only” is a city-air decision, not a law. If your room needs help in May, run it in May.</li>
+</ul>
+<p class="small muted" style="margin-top:12px">And remember some makers rate filter life as “up to 1 year” in calendar time. In that case, storing the machine may not extend the filter's life — read the exact wording on the <a href="filter-life.html" style="text-decoration:underline">filter-change page</a> for each model.</p></div>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>How many days is winter for purifier use?</h3><p class="small muted" style="margin-top:10px">It depends on your city. In Delhi the worst months are November–February, which is why this page uses 120 days as a simple example. Coastal cities have a flatter year. Use your city's monthly averages (see our seasonal guide) and pick your own season length.</p></div><div class="panel"><h3>Does storing a purifier damage the filter?</h3><p class="small muted" style="margin-top:10px">Stored dry and clean, no. Humidity and dust are the risks: wash the pre-filter, let everything dry fully, and cover the machine. But note that a filter rated 'up to 1 year' in calendar time may age in storage anyway — check the maker's wording.</p></div><div class="panel"><h3>What is the biggest saving from winter-only running?</h3><p class="small muted" style="margin-top:10px">Usually the filter you never buy. Electricity savings are real but smaller: in our Coway example, ₹4,892 of the ₹6,568 five-year saving is one avoided filter.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://aqitracker.com/ownership-cost.html" style="text-decoration:underline">Our five-year ownership calculator and model table</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/filter-life.html" style="text-decoration:underline">Our filter-life guide — rated hours by model</a></li><li style="margin-bottom:6px"><a href="https://www.iqair.com/world-most-polluted-cities" style="text-decoration:underline">IQAir World Air Quality Report 2025 — Delhi monthly PM2.5</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

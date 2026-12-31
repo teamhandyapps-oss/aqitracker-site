@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can you wash a HEPA filter? — AQI Tracker</title>
+<meta name="description" content="Short answer: wash the pre-filter, never the HEPA. What each filter stage allows, a 2-minute monthly routine, and the mistakes that quietly kill a purifier.">
+<link rel="canonical" href="https://aqitracker.com/wash-hepa-filter.html">
+<meta property="og:title" content="Can you wash a HEPA filter? — AQI Tracker">
+<meta property="og:description" content="Short answer: wash the pre-filter, never the HEPA. What each filter stage allows, a 2-minute monthly routine, and the mistakes that quietly kill a purifier.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/wash-hepa-filter.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Can you wash a HEPA filter? — AQI Tracker">
+<meta name="twitter:description" content="Short answer: wash the pre-filter, never the HEPA. What each filter stage allows, a 2-minute monthly routine, and the mistakes that quietly kill a purifier.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Can you wash a HEPA filter?", "item": "https://aqitracker.com/wash-hepa-filter.html"}]}, {"@type": "Article", "headline": "Can you wash a HEPA filter?", "description": "Short answer: wash the pre-filter, never the HEPA. What each filter stage allows, a 2-minute monthly routine, and the mistakes that quietly kill a purifier.", "url": "https://aqitracker.com/wash-hepa-filter.html", "inLanguage": "en-IN", "datePublished": "2027-01-09", "dateModified": "2027-01-09", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I wash and reuse a HEPA filter?", "acceptedAnswer": {"@type": "Answer", "text": "No — unless your manual explicitly labels that exact filter washable. Washing collapses HEPA fibres, destroys any electrostatic charge in the media, and leaves damp fibres that can grow mould. Wash only the coarse pre-filter mesh."}}, {"@type": "Question", "name": "How often should I clean the pre-filter?", "acceptedAnswer": {"@type": "Answer", "text": "Monthly is the maker norm (Philips says every month, triggered by its F0 indicator). In heavy dust or smog season, every two weeks is reasonable. It takes two minutes."}}, {"@type": "Question", "name": "My filter looks dirty but the light is off. Should I wash it?", "acceptedAnswer": {"@type": "Answer", "text": "No. Dirt on the surface does not mean the fine fibres are spent, and washing will only damage them. Check the built-in hours/months counter or your purchase date instead — see our filter-life guide for rated hours by model."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">Can you wash a HEPA filter?</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">Wash the mesh. Replace the HEPA. Here is why.</h1>
+<p class="lede" style="margin-top:22px">It feels wrong to throw a dirty filter away, so wonderfully, you can wash part of it. The trick is knowing which part. One stage is made to be rinsed. The expensive stage is destroyed by water. Here is the rule for each stage, in the makers' own words.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-09">Published 9 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>Three stages, three different rules</h2>
+<div class="table-wrap table-plain" style="margin-top:20px"><table class="cards-sm">
+<thead><tr><th scope="col">Stage</th><th scope="col">What it catches</th><th scope="col">Wash it?</th><th scope="col">What to do instead</th></tr></thead>
+<tbody>
+<tr><td><strong>Pre-filter</strong><div class="micro muted">coarse mesh at the front</div></td><td class="small" data-label="Catches">Hair, lint, large dust</td><td class="small" data-label="Wash"><strong>Yes</strong> — rinse monthly, dry fully</td><td class="small" data-label="Instead">Vacuum or rinse; replace only if torn</td></tr>
+<tr><td><strong>HEPA filter</strong><div class="micro muted">the fine particle stage</div></td><td class="small" data-label="Catches">Fine particles including PM2.5</td><td class="small" data-label="Wash"><strong>Never</strong> — water crushes its fibres</td><td class="small" data-label="Instead">Replace when the indicator says, or by rated hours</td></tr>
+<tr><td><strong>Activated carbon</strong><div class="micro muted">smell and gas stage</div></td><td class="small" data-label="Catches">Some odours and gases (not PM2.5)</td><td class="small" data-label="Wash"><strong>No</strong></td><td class="small" data-label="Instead">Replace with the HEPA stage as directed</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Philips' India support page says its HEPA and carbon filters are “not washable nor vacuum cleanable” and must be replaced, while its pre-filter is washable and should be cleaned every month. Winix's FAQ gives the same rule. Always check your own manual — a few machines label a washable HEPA explicitly; if yours does not say so, do not wash it.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">Your 2-minute monthly routine</h2>
+<ol class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px">Switch off and unplug. Open the cover the way the manual shows.</li>
+<li style="margin-bottom:8px">Lift out the mesh pre-filter. Vacuum loose dust, then rinse under a tap if the manual allows.</li>
+<li style="margin-bottom:8px">Shake off water and let it dry completely in shade — at least a few hours. Never refit a damp filter.</li>
+<li style="margin-bottom:8px">Wipe the sensor window with a dry cloth. Dust on the sensor is why displays misread.</li>
+<li style="margin-bottom:8px">Refit, close, and note the date on tape on the back of the machine. Future-you says thanks.</li>
+</ol></div>
+<div class="panel"><h2 class="eyebrow">Why this one habit saves money</h2>
+<p class="small" style="margin-top:12px">The pre-filter is a bodyguard. It stops road dust before the dust reaches the HEPA paper you paid for. Skip it for a whole winter and grit packs into the fine filter early — same machine, same room, half the filter life. Rinsing a mesh costs nothing and is the cheapest life-extender a purifier has.</p>
+<p class="small muted" style="margin-top:12px">Vacuuming the HEPA itself is also a mistake people make with good intentions: strong suction can tear the paper and open leaks that air slips through. If the indicator lights, the filter has spent its hours — our <a href="filter-life.html" style="text-decoration:underline">filter-change guide</a> shows the dated hours for each model in our table, including the four that publish no life at all.</p></div>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>Can I wash and reuse a HEPA filter?</h3><p class="small muted" style="margin-top:10px">No — unless your manual explicitly labels that exact filter washable. Washing collapses HEPA fibres, destroys any electrostatic charge in the media, and leaves damp fibres that can grow mould. Wash only the coarse pre-filter mesh.</p></div><div class="panel"><h3>How often should I clean the pre-filter?</h3><p class="small muted" style="margin-top:10px">Monthly is the maker norm (Philips says every month, triggered by its F0 indicator). In heavy dust or smog season, every two weeks is reasonable. It takes two minutes.</p></div><div class="panel"><h3>My filter looks dirty but the light is off. Should I wash it?</h3><p class="small muted" style="margin-top:10px">No. Dirt on the surface does not mean the fine fibres are spent, and washing will only damage them. Check the built-in hours/months counter or your purchase date instead — see our filter-life guide for rated hours by model.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://www.philips.co.in/c-f/XC000012496/how-and-when-should-i-clean-replace-my-air-purifier-s-filters-and-sensor" style="text-decoration:underline">Philips India support — cleaning and replacing filters and sensor</a></li><li style="margin-bottom:6px"><a href="https://winixindia.in/pages/faqs" style="text-decoration:underline">Winix India FAQs — filter cleaning rules</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/filter-life.html" style="text-decoration:underline">Our filter-life guide by model</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

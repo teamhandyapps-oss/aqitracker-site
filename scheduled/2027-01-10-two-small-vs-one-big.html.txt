@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two small purifiers, or one big one? — AQI Tracker</title>
+<meta name="description" content="Doors closed at night change the answer. Two bedroom-sized purifiers can beat one big hall machine for less money. Room-by-room maths with real CADR figures.">
+<link rel="canonical" href="https://aqitracker.com/two-small-vs-one-big.html">
+<meta property="og:title" content="Two small purifiers, or one big one? — AQI Tracker">
+<meta property="og:description" content="Doors closed at night change the answer. Two bedroom-sized purifiers can beat one big hall machine for less money. Room-by-room maths with real CADR figures.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/two-small-vs-one-big.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Two small purifiers, or one big one? — AQI Tracker">
+<meta name="twitter:description" content="Doors closed at night change the answer. Two bedroom-sized purifiers can beat one big hall machine for less money. Room-by-room maths with real CADR figures.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Two small purifiers, or one big one?", "item": "https://aqitracker.com/two-small-vs-one-big.html"}]}, {"@type": "Article", "headline": "Two small purifiers, or one big one?", "description": "Doors closed at night change the answer. Two bedroom-sized purifiers can beat one big hall machine for less money. Room-by-room maths with real CADR figures.", "url": "https://aqitracker.com/two-small-vs-one-big.html", "inLanguage": "en-IN", "datePublished": "2027-01-10", "dateModified": "2027-01-10", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can one purifier clean my whole flat?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the flat behaves like one room — doors open, no partitions blocking airflow. With bedroom doors shut at night, each closed room effectively needs its own cleaning. Size per room, then decide how many rooms matter."}}, {"@type": "Question", "name": "Is it cheaper to buy two small purifiers or one big one?", "acceptedAnswer": {"@type": "Answer", "text": "Often two bedroom-sized machines cost less than one large living-room machine (₹19,980 for two 4 Lites vs ₹26,499 for one 600 m³/h Philips in our Dec 2026 table) — but you buy two filters to track and replace."}}, {"@type": "Question", "name": "Where should the purifier sit in a bedroom?", "acceptedAnswer": {"@type": "Answer", "text": "Away from walls, curtains and furniture that block its inlet and outlet, ideally a short distance from the bed so the sensor reads room air, not just cleaned air leaving the machine. Follow your manual's clearance distances."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">Two small purifiers, or one big one?</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">One big purifier in the hall, or small ones where you sleep?</h1>
+<p class="lede" style="margin-top:22px">Salesmen love one big machine. Bedrooms, though, are where you spend eight sealed hours a night — and clean air does not travel well through a closed door. Sometimes two smaller purifiers, placed where people actually are, beat one large one for less money. Here is the maths.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-10">Published 10 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>Start with the closed door</h2>
+<p class="small muted" style="margin-top:12px">A purifier cleans the room it sits in. With the door shut — how most people sleep in winter — a hall machine does almost nothing for the bedroom behind the door. With the door open, some sharing happens, but the hall machine is then also trying to clean the hall, the passage and the bedroom: a much bigger volume.</p>
+<p class="small muted" style="margin-top:12px">So compare like with like: purifier <em>per room used</em>, not per flat. Our <a href="room-size.html" style="text-decoration:underline">room size calculator</a> works per room for this reason.</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th scope="col">Room (2.8 m ceiling)</th><th scope="col">CADR needed at 5 changes/hour</th><th scope="col">Cheapest in our table that clears it</th><th scope="col">Price</th></tr></thead>
+<tbody>
+<tr><td>Bedroom, 12 m² (129 sq ft)</td><td class="num" data-label="CADR needed">168 m³/h</td><td data-label="Machine">Xiaomi 4 Compact (230 m³/h)</td><td class="num" data-label="Price">₹6,699</td></tr>
+<tr><td>Second bedroom, 12 m²</td><td class="num" data-label="CADR needed">168 m³/h</td><td data-label="Machine">Xiaomi 4 Compact (230 m³/h)</td><td class="num" data-label="Price">₹6,699</td></tr>
+<tr><td>Large living room, 32 m² (344 sq ft)</td><td class="num" data-label="CADR needed">448 m³/h</td><td data-label="Machine">Philips AC4221 (600 m³/h)</td><td class="num" data-label="Price">₹26,499</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">CADR needed = area × ceiling height × 5. Machine CADRs and prices from maker/retailer pages read 27–29 December 2026. Note the Compact publishes no wattage or filter price — see the cannot-cost warning in our <a href="budget-air-purifiers.html" style="text-decoration:underline">model table</a>.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">When two small win</h2>
+<ul class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px">Everyone sleeps behind closed doors (winter, AC rooms).</li>
+<li style="margin-bottom:8px">You mainly run purifiers at night — two bedroom units on low can beat one big unit on high.</li>
+<li style="margin-bottom:8px">Two Xiaomi 4 Lites total ₹19,980 with 720 m³/h combined CADR, versus one Philips AC4221 at ₹26,499 with 600 m³/h — but only if the rooms you care about are the two bedrooms.</li>
+</ul></div>
+<div class="panel"><h2 class="eyebrow">When one big wins</h2>
+<ul class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px">Your living is mostly one open-plan space, doors open.</li>
+<li style="margin-bottom:8px">You host, cook and sit in the hall in the evening — clean the room you are in.</li>
+<li style="margin-bottom:8px">One filter to remember and pay for, one machine to store in summer.</li>
+</ul>
+<p class="small muted" style="margin-top:12px">Electricity flips too: two small machines draw more watts together than one big one, but you only run each in the room being used. Cost it per room-hour with the <a href="running-cost.html" style="text-decoration:underline">running cost calculator</a>.</p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">Room sizes above use a 2.8 m ceiling and 5 air changes an hour as examples. CADR is a top-speed figure — a machine that only just clears your number will run loud. Check the <a href="noise.html" style="text-decoration:underline">noise table</a> before putting any purifier in a bedroom.</div></div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>Can one purifier clean my whole flat?</h3><p class="small muted" style="margin-top:10px">Only if the flat behaves like one room — doors open, no partitions blocking airflow. With bedroom doors shut at night, each closed room effectively needs its own cleaning. Size per room, then decide how many rooms matter.</p></div><div class="panel"><h3>Is it cheaper to buy two small purifiers or one big one?</h3><p class="small muted" style="margin-top:10px">Often two bedroom-sized machines cost less than one large living-room machine (₹19,980 for two 4 Lites vs ₹26,499 for one 600 m³/h Philips in our Dec 2026 table) — but you buy two filters to track and replace.</p></div><div class="panel"><h3>Where should the purifier sit in a bedroom?</h3><p class="small muted" style="margin-top:10px">Away from walls, curtains and furniture that block its inlet and outlet, ideally a short distance from the bed so the sensor reads room air, not just cleaned air leaving the machine. Follow your manual's clearance distances.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://aqitracker.com/room-size.html" style="text-decoration:underline">Our room size calculator</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/budget-air-purifiers.html" style="text-decoration:underline">Our model table — CADR and prices with sources</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/noise.html" style="text-decoration:underline">Our noise table by model</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The stuffy bedroom paradox, explained — AQI Tracker</title>
+<meta name="description" content="Close the windows for clean air and the room goes stale: a purifier cannot remove CO2. Simple maths for a two-person bedroom, and a ventilation routine that works in smog season.">
+<link rel="canonical" href="https://aqitracker.com/bedroom-co2.html">
+<meta property="og:title" content="The stuffy bedroom paradox, explained — AQI Tracker">
+<meta property="og:description" content="Close the windows for clean air and the room goes stale: a purifier cannot remove CO2. Simple maths for a two-person bedroom, and a ventilation routine that works in smog season.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/bedroom-co2.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The stuffy bedroom paradox, explained — AQI Tracker">
+<meta name="twitter:description" content="Close the windows for clean air and the room goes stale: a purifier cannot remove CO2. Simple maths for a two-person bedroom, and a ventilation routine that works in smog season.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "The stuffy bedroom paradox, explained", "item": "https://aqitracker.com/bedroom-co2.html"}]}, {"@type": "Article", "headline": "The stuffy bedroom paradox, explained", "description": "Close the windows for clean air and the room goes stale: a purifier cannot remove CO2. Simple maths for a two-person bedroom, and a ventilation routine that works in smog season.", "url": "https://aqitracker.com/bedroom-co2.html", "inLanguage": "en-IN", "datePublished": "2027-01-03", "dateModified": "2027-01-03", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does an air purifier remove carbon dioxide?", "acceptedAnswer": {"@type": "Answer", "text": "No. A standard purifier filters particles from the room's own air and returns it. It does not bring in outdoor air and does not meaningfully remove CO₂. Only ventilation with outdoor air dilutes CO₂."}}, {"@type": "Question", "name": "Why does my room feel stuffy even with the purifier on?", "acceptedAnswer": {"@type": "Answer", "text": "Because stuffiness is mostly about stale air and CO₂ build-up from breathing in a closed room, while your purifier only reduces particles. The purifier light can read “good” for PM2.5 at the same time as CO₂ is high."}}, {"@type": "Question", "name": "How should I ventilate in smog season without letting pollution in?", "acceptedAnswer": {"@type": "Answer", "text": "Briefly and deliberately: cross-ventilate for about ten minutes in the afternoon when outdoor air is usually least bad, close up again, then run the purifier on a higher setting for 30–60 minutes. Check the outdoor reading (see our AQI check page) before opening up."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">The stuffy bedroom paradox, explained</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">Your purifier turns green. The room still feels stuffy.</h1>
+<p class="lede" style="margin-top:22px">Here is a puzzle many new owners notice by the third night. The purifier's light says the air is clean. But the bedroom feels stuffy by morning. Both things can be true — because the purifier and the stuffiness are about two different gases.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-03">Published 3 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>Two different problems in one room</h2>
+<p class="small muted" style="margin-top:12px">A purifier is a fan that pushes room air through a filter and back into the same room. It removes particles — dust and fine PM2.5. It does not bring in fresh air, and it does not remove carbon dioxide (CO₂), the gas you breathe out. So in a sealed bedroom, particles fall while CO₂ climbs. The green light is about particles. The stuffiness is about stale air.</p>
+<p class="small muted" style="margin-top:12px">This matters in Indian winters because the advice collides: shut windows to keep smog out, but shut them all night and the air goes stale. Treatment researchers and bodies such as ASHRAE treat CO₂ mainly as a <em>gauge of ventilation</em> — a sign the room is not getting enough outdoor air — rather than the whole story by itself.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Simple maths for a two-person bedroom</h2>
+<p class="small muted" style="margin-top:12px">Take a 12 m² bedroom with a 2.8 m ceiling — about 34 cubic metres of air. Two sleeping adults breathe out roughly 24 litres of CO₂ every hour combined. Outdoor air carries about 425 ppm (parts per million) of CO₂. How fast your room rises depends on how little fresh air leaks in — measured in air changes per hour from outside.</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th scope="col">Fresh air leaking in</th><th scope="col">After 3 hours</th><th scope="col">After 8 hours (morning)</th></tr></thead>
+<tbody>
+<tr><td>1.0 air change an hour</td><td class="num" data-label="After 3 hours">about 1,100 ppm</td><td class="num" data-label="After 8 hours">about 1,100 ppm</td></tr>
+<tr><td>0.5 air changes an hour</td><td class="num" data-label="After 3 hours">about 1,500 ppm</td><td class="num" data-label="After 8 hours">about 1,800 ppm</td></tr>
+<tr><td>0.2 air changes an hour (tight room)</td><td class="num" data-label="After 3 hours">about 2,000 ppm</td><td class="num" data-label="After 8 hours">about 3,200 ppm</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">Our arithmetic from the inputs above, following the method published by InAir's bedroom CO₂ guide (read 31 December 2026). These are calculations for a typical room, not measurements from your home. Your windows, door gaps and an exhaust fan change the leakage rate a lot.</p>
+<p class="small" style="margin-top:16px"><strong>The lesson is not the exact number.</strong> It is that a purifier cannot fix this column of the table, however big or costly it is. Only outdoor air dilutes CO₂ — and in smog season, outdoor air is exactly what you are trying to keep out.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">A routine that handles both</h2>
+<ul class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px"><strong>Ventilate on purpose, briefly.</strong> In the afternoon, when outdoor air is usually at its least bad, open windows and doors wide for 10 minutes of cross-ventilation. Then close up.</li>
+<li style="margin-bottom:8px"><strong>Then clean the room you made.</strong> Run the purifier on a higher setting for 30–60 minutes to bring particles back down before bed.</li>
+<li style="margin-bottom:8px"><strong>At night, keep the purifier quiet and low.</strong> If you sized it with the <a href="room-size.html" style="text-decoration:underline">room size calculator</a>, a lower speed may hold the room — see the <a href="noise.html" style="text-decoration:underline">noise table</a> for what “quiet” means per model.</li>
+</ul></div>
+<div class="panel"><h2 class="eyebrow">What does not solve stuffiness</h2>
+<ul class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px">A bigger purifier. It filters the same stale air faster.</li>
+<li style="margin-bottom:8px">Houseplants. A few pots cannot match even a slightly open window.</li>
+<li style="margin-bottom:8px">A split AC on fan mode. It cools the same indoor air again; it does not swap it for outdoor air.</li>
+<li style="margin-bottom:8px">A purifier display showing “good”. That light reads particles, not CO₂.</li>
+</ul>
+<p class="small muted" style="margin-top:12px">If mornings feel stuffy often, the fix is a ventilation habit — or, in a permanently sealed flat, proper filtered fresh-air ventilation — not a second purifier.</p></div>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>Does an air purifier remove carbon dioxide?</h3><p class="small muted" style="margin-top:10px">No. A standard purifier filters particles from the room's own air and returns it. It does not bring in outdoor air and does not meaningfully remove CO₂. Only ventilation with outdoor air dilutes CO₂.</p></div><div class="panel"><h3>Why does my room feel stuffy even with the purifier on?</h3><p class="small muted" style="margin-top:10px">Because stuffiness is mostly about stale air and CO₂ build-up from breathing in a closed room, while your purifier only reduces particles. The purifier light can read “good” for PM2.5 at the same time as CO₂ is high.</p></div><div class="panel"><h3>How should I ventilate in smog season without letting pollution in?</h3><p class="small muted" style="margin-top:10px">Briefly and deliberately: cross-ventilate for about ten minutes in the afternoon when outdoor air is usually least bad, close up again, then run the purifier on a higher setting for 30–60 minutes. Check the outdoor reading (see our AQI check page) before opening up.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://www.in-air.in/blog/bedroom-co2-levels-and-sleep/" style="text-decoration:underline">InAir — CO2 in a bedroom at night: levels, arithmetic and studies</a></li><li style="margin-bottom:6px"><a href="https://www.iqair.com/in-en/newsroom/when-an-air-purifier-is-not-enough-limits-you-should-know" style="text-decoration:underline">IQAir — When an air purifier is not enough: limits you should know</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/noise.html" style="text-decoration:underline">Our noise table by model</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>

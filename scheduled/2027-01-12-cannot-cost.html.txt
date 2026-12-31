@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The cheapest purifier nobody can cost — AQI Tracker</title>
+<meta name="description" content="Five of eight purifiers hide a wattage, a filter price or a filter life. Without those three figures, running cost is a guess. A scorecard of what makers publish — and a pre-buy checklist.">
+<link rel="canonical" href="https://aqitracker.com/cannot-cost.html">
+<meta property="og:title" content="The cheapest purifier nobody can cost — AQI Tracker">
+<meta property="og:description" content="Five of eight purifiers hide a wattage, a filter price or a filter life. Without those three figures, running cost is a guess. A scorecard of what makers publish — and a pre-buy checklist.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aqitracker.com/cannot-cost.html">
+<meta property="og:site_name" content="AQI Tracker">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://aqitracker.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The cheapest purifier nobody can cost — AQI Tracker">
+<meta name="twitter:description" content="Five of eight purifiers hide a wattage, a filter price or a filter life. Without those three figures, running cost is a guess. A scorecard of what makers publish — and a pre-buy checklist.">
+<meta name="twitter:image" content="https://aqitracker.com/assets/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>try{var _t=localStorage.getItem("theme");if(_t)document.documentElement.setAttribute("data-theme",_t);}catch(e){}</script>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/serif-a.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/favicon.svg" type="image/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5EGJQ7RYPG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5EGJQ7RYPG');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aqitracker.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aqitracker.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "The cheapest purifier nobody can cost", "item": "https://aqitracker.com/cannot-cost.html"}]}, {"@type": "Article", "headline": "The cheapest purifier nobody can cost", "description": "Five of eight purifiers hide a wattage, a filter price or a filter life. Without those three figures, running cost is a guess. A scorecard of what makers publish — and a pre-buy checklist.", "url": "https://aqitracker.com/cannot-cost.html", "inLanguage": "en-IN", "datePublished": "2027-01-12", "dateModified": "2027-01-12", "author": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/about.html"}, "publisher": {"@type": "Organization", "name": "AQI Tracker", "url": "https://aqitracker.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do some purifiers not publish wattage or filter life?", "acceptedAnswer": {"@type": "Answer", "text": "Makers choose what to print, and some figures live only in retailer listings or manuals. In our Dec 2026 reading, two of eight models published no wattage and four published no filter life in run-hours. We show a dash rather than borrow a number from a review."}}, {"@type": "Question", "name": "Can I estimate filter cost if the maker gives no life?", "acceptedAnswer": {"@type": "Answer", "text": "Not honestly. A filter price without a life cannot become a yearly cost. Anyone who gives you one is assuming a life. Ask the seller for the rated hours or months in writing before buying."}}, {"@type": "Question", "name": "Which purifiers in your table can be fully costed for five years?", "acceptedAnswer": {"@type": "Answer", "text": "Only models publishing price, watts, filter price and a run-hour life can: the Coway AirMega 150 (8,500 h) and Philips AC4221 (9,000 h, retailer-listed). That is why our five-year calculator offers exactly those."}}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+<a class="brand" href="./"><span class="dot"></span><span class="full">AQI Tracker</span></a>
+<nav class="nav-links">
+<a href="running-cost.html">Running cost</a>
+<a href="filter-cost.html">Filters</a>
+<a href="room-size.html">Room size</a>
+<a href="ownership-cost.html">Five years</a>
+<a href="budget-air-purifiers.html">Models</a>
+<a href="aqi-check.html">AQI check</a>
+<a href="data.html">Data</a>
+<a href="guides.html">Guides</a>
+</nav>
+<button class="theme-btn" type="button" aria-label="Switch to dark">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a> · <a href="guides.html">Guides</a> · <span aria-current="page">The cheapest purifier nobody can cost</span></nav>
+<p class="eyebrow">Guide</p>
+<h1 style="margin-top:16px;max-width:22ch">The most expensive purifier is the one with no numbers on the box.</h1>
+<p class="lede" style="margin-top:22px">Price is the only figure every box prints in big letters. It is also the least useful number on the box. To know what a purifier will cost you, you need three more figures — and in our table of eight popular models, most makers simply do not publish at least one of them.</p>
+<p class="micro muted" style="margin-top:18px"><time datetime="2027-01-12">Published 12 January 2027</time> · Simple language, every figure sourced. Read the <a href="data.html" style="text-decoration:underline">sources and method</a> page for how we check numbers.</p>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
+<h2>A scorecard of what is missing</h2>
+<p class="small muted" style="margin-top:12px">For each model we record five things from the maker's or retailer's own page: price, CADR, watts, filter price, and filter life. A tick means published; a dash means not published anywhere we could read on 27–29 December 2026. We never fill a dash with a guess from another site.</p>
+<div class="table-wrap table-plain" style="margin-top:22px"><table class="cards-sm">
+<thead><tr><th scope="col">Purifier</th><th scope="col">Price</th><th scope="col">CADR</th><th scope="col">Watts</th><th scope="col">Filter price</th><th scope="col">Filter life (run-hours)</th></tr></thead>
+<tbody>
+<tr><td>Xiaomi 4 Compact — ₹6,699</td><td class="num" data-label="Price">✓</td><td class="num" data-label="CADR">✓ 230</td><td class="num" data-label="Watts"><span class="dash">—</span></td><td class="num" data-label="Filter price"><span class="dash">—</span></td><td class="num" data-label="Filter life"><span class="dash">—</span></td></tr>
+<tr><td>Xiaomi 4 Lite — ₹9,990</td><td class="num" data-label="Price">✓</td><td class="num" data-label="CADR">✓ 360</td><td class="num" data-label="Watts">✓ 33 W</td><td class="num" data-label="Filter price">✓ ₹3,192</td><td class="num" data-label="Filter life"><span class="dash">—</span></td></tr>
+<tr><td>Coway AirMega 100 — ₹11,999</td><td class="num" data-label="Price">✓</td><td class="num" data-label="CADR">✓ 240</td><td class="num" data-label="Watts"><span class="dash">—</span></td><td class="num" data-label="Filter price"><span class="dash">—</span></td><td class="num" data-label="Filter life"><span class="dash">—</span></td></tr>
+<tr><td>Philips AC1711 — ₹14,799</td><td class="num" data-label="Price">✓</td><td class="num" data-label="CADR">✓ 300</td><td class="num" data-label="Watts">✓ 27 W</td><td class="num" data-label="Filter price">✓ ₹4,995</td><td class="num" data-label="Filter life"><span class="dash">—</span></td></tr>
+<tr><td>Coway AirMega 150 — ₹17,999</td><td class="num" data-label="Price">✓</td><td class="num" data-label="CADR">✓ 303</td><td class="num" data-label="Watts">✓ 38 W</td><td class="num" data-label="Filter price">✓ ₹4,892</td><td class="num" data-label="Filter life">✓ 8,500 h</td></tr>
+<tr><td>Philips AC4221 — ₹26,499</td><td class="num" data-label="Price">✓</td><td class="num" data-label="CADR">✓ 600</td><td class="num" data-label="Watts">✓ 54 W</td><td class="num" data-label="Filter price">✓ ₹5,995</td><td class="num" data-label="Filter life">✓ 9,000 h*</td></tr>
+<tr><td>Coway AirMega 250 — ₹31,999</td><td class="num" data-label="Price">✓</td><td class="num" data-label="CADR">✓ 261</td><td class="num" data-label="Watts">✓ 64 W</td><td class="num" data-label="Filter price"><span class="dash">—</span></td><td class="num" data-label="Filter life">1 year†</td></tr>
+<tr><td>Sharp FX-J80M-H — ₹35,990</td><td class="num" data-label="Price">✓</td><td class="num" data-label="CADR">✓ 480</td><td class="num" data-label="Watts">✓ 48 W</td><td class="num" data-label="Filter price">✓ ₹4,592</td><td class="num" data-label="Filter life">up to 2 yrs†</td></tr>
+</tbody></table></div>
+<p class="micro muted" style="margin-top:12px">*AC4221's 9,000 hours is listed by retailer Croma, not Philips' store page. †Stated in calendar years, not run-hours, so a yearly filter cost cannot be worked out honestly from it. Full source links per figure are on our <a href="data.html" style="text-decoration:underline">sources page</a>.</p>
+<p class="small" style="margin-top:16px"><strong>Count it:</strong> only 2 of these 8 models can be fully costed over five years from published figures. The cheapest model on the list misses three of the five numbers entirely.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap grid-2">
+<div class="panel"><h2 class="eyebrow">Why missing numbers cost you money</h2>
+<p class="small" style="margin-top:12px">No wattage means no electricity estimate. No filter price means the biggest yearly cost is a surprise a year later. No filter life means nobody — not us, not a calculator, not a salesman — can honestly turn that filter price into a cost per year. Websites that fill these gaps with “typical” figures are showing you their guess dressed as your answer.</p>
+<p class="small muted" style="margin-top:12px">A missing figure is not proof of a bad machine. It is proof that the <em>running cost</em> is unknowable before you buy. For a machine you may keep for five years, that is worth more than a ₹1,000 discount.</p></div>
+<div class="panel"><h2 class="eyebrow">Ask these five questions before you pay</h2>
+<ol class="small" style="margin:12px 0 0 18px;padding:0">
+<li style="margin-bottom:8px"><strong>CADR?</strong> (clean air per hour, at top speed)</li>
+<li style="margin-bottom:8px"><strong>Watts?</strong> (power draw at that speed)</li>
+<li style="margin-bottom:8px"><strong>Replacement filter price?</strong> (genuine part, today)</li>
+<li style="margin-bottom:8px"><strong>Filter life in hours or months</strong> — and is it the maker's figure or a retailer's?</li>
+<li style="margin-bottom:8px"><strong>Which setting will I actually sleep with?</strong> — top-speed numbers mean little if turbo keeps you awake; check our <a href="noise.html" style="text-decoration:underline">noise table</a>.</li>
+</ol>
+<p class="small muted" style="margin-top:12px">If a seller cannot answer, assume the running cost is unknown — because it is. Then decide with your eyes open, using the <a href="running-cost.html" style="text-decoration:underline">calculator</a> for whatever figures you do get.</p></div>
+</div></section>
+<section><div class="wrap"><h2>Questions people ask</h2><div class="grid-2" style="margin-top:20px"><div class="panel"><h3>Why do some purifiers not publish wattage or filter life?</h3><p class="small muted" style="margin-top:10px">Makers choose what to print, and some figures live only in retailer listings or manuals. In our Dec 2026 reading, two of eight models published no wattage and four published no filter life in run-hours. We show a dash rather than borrow a number from a review.</p></div><div class="panel"><h3>Can I estimate filter cost if the maker gives no life?</h3><p class="small muted" style="margin-top:10px">Not honestly. A filter price without a life cannot become a yearly cost. Anyone who gives you one is assuming a life. Ask the seller for the rated hours or months in writing before buying.</p></div><div class="panel"><h3>Which purifiers in your table can be fully costed for five years?</h3><p class="small muted" style="margin-top:10px">Only models publishing price, watts, filter price and a run-hour life can: the Coway AirMega 150 (8,500 h) and Philips AC4221 (9,000 h, retailer-listed). That is why our five-year calculator offers exactly those.</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Sources</h2><ul class="small muted" style="margin:14px 0 0 18px;padding:0"><li style="margin-bottom:6px"><a href="https://aqitracker.com/budget-air-purifiers.html" style="text-decoration:underline">Our sourced model table — five figures per model, each linked</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/ownership-cost.html" style="text-decoration:underline">Our five-year ownership calculator (costable models only)</a></li><li style="margin-bottom:6px"><a href="https://aqitracker.com/data.html" style="text-decoration:underline">Sources and method</a></li></ul><p class="micro muted" style="margin-top:12px">Links read on 31 December 2026 unless a page says otherwise. Prices and specifications change — check the source before you buy.</p></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="disclaimer">This is a specification comparison from published figures, not a tested review and not medical advice. We have not run these machines in a room and we do not measure filtration performance. Figures were read from the sources linked on this page on the dates shown.</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div>
+<strong style="color:var(--ink)">AQI Tracker</strong><br>
+Understand your air. Calculate what cleaner air costs.<br>
+Purifier maths for Indian homes. Built on published specs and state tariff orders.
+</div>
+<div>This is a specification comparison from published figures, not a tested review. We have not run these machines in a room and we do not measure filtration performance.</div>
+<div><a href="data.html">Sources and method</a><br><a href="most-polluted-cities.html">The ten most polluted cities</a><br><a href="./">Home</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a><br><a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="assets/theme.js" defer></script>
+</body>
+</html>
