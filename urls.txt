@@ -32,3 +32,4 @@ https://aqitracker.com/running-cost.html
 https://aqitracker.com/worth-it.html
 https://aqitracker.com/guides.html
 https://aqitracker.com/electricity-cost-by-state.html
+https://aqitracker.com/cadr-per-watt.html
